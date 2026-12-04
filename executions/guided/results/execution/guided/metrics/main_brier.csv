@@ -1,0 +1,4 @@
+metric,value,n_points,script
+Brier_M0,0.2143599471364103,7129,src/03_fit_models.py
+Brier_M1,0.21438970588173684,7129,src/03_fit_models.py
+Delta,2.9758745326541325e-05,7129,src/03_fit_models.py

@@ -1,0 +1,9 @@
+check,expected,observed,pass,detail
+live_oof_sha256_is_corrected,ace5371adac25ec4eb5b7033b9282fc6d9d8337b152204fe2e6ba355346d4f05,ace5371adac25ec4eb5b7033b9282fc6d9d8337b152204fe2e6ba355346d4f05,True,
+live_main_brier_sha256_is_corrected,054463ea91b150e021ac59aea7f60b75a300ea3dd768ca3baf4ee5f962c715b5,054463ea91b150e021ac59aea7f60b75a300ea3dd768ca3baf4ee5f962c715b5,True,
+guided_cv_checks_rows,126,126,True,
+guided_cv_checks_all_pass,True,True,True,
+guided_inner_coverage_rows,40,40,True,
+guided_inner_coverage_exactly_one,min=max=1,"min=1,max=1",True,columns min_predictions_per_point/max_predictions_per_point
+live_cv_summary_after_archive,> archive generated_at_utc,2026-11-24T22:39:20.187194+00:00 > 2026-11-24T22:21:48.047034+00:00,True,
+archive_values_differ_from_live,different,"archive M0=0.2153973641475521, live M0=0.2143599471364103",True,Archive is superseded and excluded from all computations

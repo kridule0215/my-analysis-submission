@@ -1,0 +1,11 @@
+{
+  "excluded_match": "match_18",
+  "rows_before": 7129,
+  "rows_after": 6860,
+  "rows_removed": 269,
+  "n_points": 6860,
+  "n_matches": 30,
+  "B_M0": 0.21224234019999716,
+  "B_M1": 0.21225784372588336,
+  "Delta": 1.5503525886195746e-05
+}

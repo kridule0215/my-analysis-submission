@@ -1,0 +1,18 @@
+# Runtime dependencies for the three executions and the comparison.
+#
+# The three executions were run at slightly different patch versions. Exact
+# recorded versions per execution are in environments/*.md; the ranges below
+# are the ones under which the saved results reproduce within the recorded
+# 1e-12 arithmetic tolerance.
+#
+# Python: 3.14.6 (recorded by the three execution workspaces; the comparison
+# workspace's interpreter was read at assembly time)
+
+pandas>=3.1.1,<3.2
+numpy>=2.5.4,<2.6
+scipy>=1.18.1,<1.19
+scikit-learn>=1.9.1,<2.0
+
+# Read-only inspection of the guided Excel verification workbooks
+# (comparison/src/08_excel_evidence.py).
+openpyxl>=3.1,<4

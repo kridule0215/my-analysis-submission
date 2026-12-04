@@ -1,0 +1,10 @@
+check,pass,detail
+one_oof_row_per_model_row,True,7129 vs 7129
+same_outer_folds_for_M0_and_M1,True,one shared outer fold assignment used for both models
+same_inner_folds_for_M0_and_M1,True,one shared inner fold assignment used for both models
+predictions_in_unit_interval,True,
+selected_C_in_grid,True,
+no_missing_predictions,True,
+no_match_in_outer_train_and_test,True,0
+no_match_in_inner_train_and_validation,True,0
+inner_tuning_only_on_outer_training_matches,True,0

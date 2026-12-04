@@ -1,0 +1,7 @@
+check,value,pass
+all_rows_predicted_once,7129,True
+probabilities_in_0_1,0,True
+C_in_grid,0,True
+match_in_one_outer_fold,0,True
+M1_equals_M0_plus_roll5,1,True
+nonconverged_fits,0,True

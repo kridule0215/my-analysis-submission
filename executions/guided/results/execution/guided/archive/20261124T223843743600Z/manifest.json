@@ -1,0 +1,86 @@
+{
+  "created_at_utc": "2026-11-24T22:38:43.743600+00:00",
+  "status": "superseded_pre_correction",
+  "files": [
+    {
+      "path": "cv/convergence_warnings.csv",
+      "sha256": "4ea57f1299e761fa9df1075a166959a9525254e4c14fdb7e274d2edd2be65479",
+      "bytes": 53
+    },
+    {
+      "path": "cv/cv_checks.csv",
+      "sha256": "2a381de8cff7a1ccf964bb423f5c3501aadcb9c79bd3a8d839c349664ea1c8e2",
+      "bytes": 1886
+    },
+    {
+      "path": "cv/environment.json",
+      "sha256": "40bcd1f06cf34ba549a97d8f33cfbc0ea8213657c783f545b4121f8e879b3a5c",
+      "bytes": 951
+    },
+    {
+      "path": "cv/inner_folds.csv",
+      "sha256": "b50c4627528411dec092c076fb057c7412dc63e6c73a7ad0a4465114aeba1e74",
+      "bytes": 729767
+    },
+    {
+      "path": "cv/inner_tuning_summary.csv",
+      "sha256": "a517158349b42e424336a3955e1e783b4f3c80828bfa8cfb0061e357cb4b72ed",
+      "bytes": 1443
+    },
+    {
+      "path": "cv/model_call_log.md",
+      "sha256": "09251e370846c2fe14020959212ff3495ab4830adb4fe2b1800762b9183892f9",
+      "bytes": 904
+    },
+    {
+      "path": "cv/model_calls.csv",
+      "sha256": "9c5a0fe5722fefc26de2c4a7c9ae8539ab06fdcd9027e0c2d8bfe7e08deb04e6",
+      "bytes": 23435
+    },
+    {
+      "path": "cv/outer_folds.csv",
+      "sha256": "3f5e2f8d2c38ca048cb74a0df2572213ac79044ef416c440fefbdcc476c03296",
+      "bytes": 182483
+    },
+    {
+      "path": "cv/row_counts.csv",
+      "sha256": "bd176e2d55b1198044768dc409a394b72439b316ce7ae21248774d76a14ce289",
+      "bytes": 148
+    },
+    {
+      "path": "cv/selected_C.csv",
+      "sha256": "790e980c61e54635a5d22efec33fb523e3866f35d9a2618e7d71250002d1d415",
+      "bytes": 306
+    },
+    {
+      "path": "cv/summary.json",
+      "sha256": "816f65257bc7498fdb4d67c874addfbd3cab68eaad0618b08e92d166bc4e33ba",
+      "bytes": 2140
+    },
+    {
+      "path": "metrics/main_brier.csv",
+      "sha256": "138303603b78177c79415053795c5dabd5a31d6575f79c028a46d9a0d43b0067",
+      "bytes": 193
+    },
+    {
+      "path": "metrics/per_fold_brier.csv",
+      "sha256": "7771440913a86385ee59ebba6e9a76f886145d45c7879f2cfcf602c9368211b5",
+      "bytes": 390
+    },
+    {
+      "path": "metrics/per_match_brier.csv",
+      "sha256": "0521fe9b5cb1d6faf5edb596d75e84249c7b4a92c21887e24b81f047bad3bfca",
+      "bytes": 2372
+    },
+    {
+      "path": "predictions/oof_predictions.csv",
+      "sha256": "3af5a41d2c646d1fc0134021e813171ae4ad502cda5398997c5d0a5a8dceef0e",
+      "bytes": 1088407
+    },
+    {
+      "path": "src/03_fit_models.py",
+      "sha256": "ace936383cb18a46b03852ab3432494b22f95e2b8184b4baea32755c07fd5947",
+      "bytes": 21449
+    }
+  ]
+}

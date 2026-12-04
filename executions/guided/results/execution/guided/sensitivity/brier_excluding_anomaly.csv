@@ -1,0 +1,4 @@
+metric,value,n_points,script
+Brier_M0,0.2122423401999971,6860,src/05_sensitivity.py
+Brier_M1,0.21225784372588336,6860,src/05_sensitivity.py
+Delta,1.5503525886251257e-05,6860,src/05_sensitivity.py

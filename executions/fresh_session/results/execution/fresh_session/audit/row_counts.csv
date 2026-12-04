@@ -1,0 +1,4 @@
+step,rows_before,rows_after,rows_removed,reason
+01_audit_data,7284,7284,0,raw data read; no rows dropped at audit
+02_build_model_table,7284,7129,155,first five points of every match excluded from both M0 and M1
+05_sensitivity,7129,6860,269,"exclude match_18 (verified cumulative-count anomaly, set 1)"

@@ -1,0 +1,25 @@
+check,expected,observed,pass,detail
+preflight_Brier_M0_agrees,True,True,True,abs diff = 0.000e+00
+preflight_Brier_M1_agrees,True,True,True,abs diff = 0.000e+00
+preflight_Delta_agrees,True,True,True,abs diff = 0.000e+00
+no_rows_filtered_or_dropped,7129,7129,True,"No filters, merges or drops in this stage."
+expected_point_count,7129,7129,True,
+expected_match_count,31,31,True,
+unique_point_keys,7129,7129,True,
+binary_target,0,0,True,
+probabilities_finite_and_in_range,0,0,True,
+saved_row_losses_match_recomputed,0,0,True,
+replicate_count,5000,5000,True,
+seed,20261206,20261206,True,
+drawn_matches_per_replicate_min,31,31,True,
+drawn_matches_per_replicate_max,31,31,True,
+same_draws_reproduce_all_M0_scores,True,True,True,max abs diff = 0.000e+00
+same_draws_reproduce_all_M1_scores,True,True,True,max abs diff = 0.000e+00
+same_draws_reproduce_all_Deltas,True,True,True,max abs diff = 0.000e+00
+multiplicity_expansion_matches_pooled_M0,True,True,True,replicate 3039; max count 8; abs diff = 0.000e+00
+repeated_matches_occur,True,True,True,Random sampling of 31 from 31 with replacement produces repeats in every replicate.
+pooled_metric_differs_from_unweighted_match_average,True,True,True,unweighted match average = 0.200225134151; pooled replicate value = 0.211158717758
+delta_percentiles_ordered_and_finite,True,True,True,
+full_sample_counts_reproduce_preflight_Brier_M0,True,True,True,abs diff = 2.776e-17
+no_preexisting_output_overwritten,0,0,True,
+no_runtime_warnings,0,0,True,Any warnings are recorded in bootstrap_summary.json.

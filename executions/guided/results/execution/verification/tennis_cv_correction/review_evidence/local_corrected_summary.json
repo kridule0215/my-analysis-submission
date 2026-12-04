@@ -1,0 +1,79 @@
+{
+  "script": "src/03_fit_models.py",
+  "run_id": "verification_corrected",
+  "generated_at_utc": "2026-11-24T22:29:24.869561+00:00",
+  "rows_before": 7129,
+  "rows_after": 7129,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selected_C": {
+    "M0": {
+      "1": 0.1,
+      "2": 0.01,
+      "3": 0.01,
+      "4": 0.01,
+      "5": 0.01
+    },
+    "M1": {
+      "1": 0.1,
+      "2": 0.01,
+      "3": 0.01,
+      "4": 0.01,
+      "5": 0.01
+    }
+  },
+  "Brier_M0": 0.21435994713641032,
+  "Brier_M1": 0.214389705881736,
+  "Delta": 2.9758745325680902e-05,
+  "all_checks_pass": true,
+  "check_count": 126,
+  "failed_checks": [],
+  "n_model_fits": 130,
+  "convergence_warning_count": 0,
+  "package_versions": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "seeds": {
+    "random_seed": null,
+    "note": "No randomness used: GroupKFold without shuffle and lbfgs logistic regression are deterministic."
+  },
+  "output_paths": [
+    "results/execution/verification_corrected/cv/outer_folds.csv",
+    "results/execution/verification_corrected/cv/inner_folds.csv",
+    "results/execution/verification_corrected/cv/inner_tuning_summary.csv",
+    "results/execution/verification_corrected/cv/inner_prediction_coverage.csv",
+    "results/execution/verification_corrected/cv/selected_C.csv",
+    "results/execution/verification_corrected/cv/model_calls.csv",
+    "results/execution/verification_corrected/cv/convergence_warnings.csv",
+    "results/execution/verification_corrected/cv/cv_checks.csv",
+    "results/execution/verification_corrected/cv/environment.json",
+    "results/execution/verification_corrected/predictions/oof_predictions.csv",
+    "results/execution/verification_corrected/metrics/main_brier.csv",
+    "results/execution/verification_corrected/metrics/per_fold_brier.csv",
+    "results/execution/verification_corrected/metrics/per_match_brier.csv"
+  ],
+  "stage_limits": {
+    "bootstrap_run": false,
+    "sensitivity_run": false,
+    "autonomous_run": false,
+    "fresh_session_run": false,
+    "raw_data_modified": false,
+    "model_table_modified": false,
+    "audit_outputs_modified": false,
+    "feature_outputs_modified": false,
+    "plan_modified": false,
+    "AGENTS_modified": false,
+    "manual_notes_modified": false
+  }
+}

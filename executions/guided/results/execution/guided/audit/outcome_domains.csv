@@ -1,0 +1,11 @@
+column,value,count,expected_domain,in_expected_domain
+server,1,3567,"1,2",True
+server,2,3717,"1,2",True
+point_victor,2,3566,"1,2",True
+point_victor,1,3718,"1,2",True
+game_victor,0,6096,"0,1,2",True
+game_victor,1,616,"0,1,2",True
+game_victor,2,572,"0,1,2",True
+set_victor,0,7167,"0,1,2",True
+set_victor,1,64,"0,1,2",True
+set_victor,2,53,"0,1,2",True

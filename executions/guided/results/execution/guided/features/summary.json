@@ -1,0 +1,29 @@
+{
+  "script": "src/02_build_model_table.py",
+  "run_id": "guided",
+  "generated_at_utc": "2026-11-24T21:45:40.046722+00:00",
+  "python_version": "3.14.6",
+  "rows_before": 7284,
+  "rows_after": 7129,
+  "eligible_dimensions": {
+    "rows": 7129,
+    "matches": 31,
+    "sets": 117,
+    "games": 1174
+  },
+  "M0_predictor_count": 57,
+  "M1_predictor_count": 58,
+  "all_checks_pass": true,
+  "check_count": 30,
+  "failed_checks": [],
+  "worked_example_count": 8,
+  "stage_limits": {
+    "encoders_fitted": false,
+    "scalers_fitted": false,
+    "cv_folds_assigned": false,
+    "statistical_models_fitted": false,
+    "raw_data_modified": false,
+    "plan_modified": false,
+    "mistakes_md_modified": false
+  }
+}

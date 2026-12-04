@@ -1,0 +1,4 @@
+purpose,seed,where_used
+paired_match_bootstrap,20261206,src/04_bootstrap_uncertainty.py
+model_fitting,none,deterministic lbfgs; GroupKFold has no shuffle
+feature_construction,none,deterministic transformations only

@@ -1,0 +1,10 @@
+{
+  "rows_before_first5_exclusion":7284,
+  "rows_after_first5_exclusion":7129,
+  "rows_removed":155,
+  "n_features_M0":57,
+  "n_features_M1":58,
+  "n_matches_remaining":31,
+  "n_sets_remaining":117,
+  "leakage_checks_all_passed":true
+}

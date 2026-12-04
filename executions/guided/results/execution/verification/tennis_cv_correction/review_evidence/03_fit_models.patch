@@ -1,0 +1,131 @@
+--- original/src/03_fit_models.py
++++ corrected/src/03_fit_models.py
+@@ -66,6 +66,7 @@
+         StandardScaler(),
+         LogisticRegression(
+             C=C,
++            l1_ratio=0.0,
+             solver="lbfgs",
+             max_iter=MAX_ITER,
+             random_state=None,
+@@ -248,6 +249,7 @@
+     inner_rows: list[dict] = []
+     call_rows: list[dict] = []
+     warning_rows: list[dict] = []
++    inner_coverage_rows: list[dict] = []
+ 
+     for fold, train_pos, valid_pos in outer_splits:
+         train_inner_labels = inner_assign[fold - 1, train_pos]
+@@ -255,10 +257,15 @@
+             scores: list[float] = []
+             for C in C_GRID:
+                 inner_pred = np.full(len(train_pos), np.nan)
++                inner_prediction_counts = np.zeros(len(train_pos), dtype=int)
+                 for inner_fold in range(1, N_INNER + 1):
+-                    is_inner_train = train_inner_labels == inner_fold
+-                    inner_train_pos = train_pos[is_inner_train]
+-                    inner_valid_pos = train_pos[~is_inner_train]
++                    # Saved labels identify the HELD-OUT validation fold.
++                    # Train on its complement; predict only its own rows.
++                    is_inner_valid = train_inner_labels == inner_fold
++                    inner_train_pos = train_pos[~is_inner_valid]
++                    inner_valid_pos = train_pos[is_inner_valid]
++                    if set(groups[inner_train_pos]) & set(groups[inner_valid_pos]):
++                        raise RuntimeError("Actual inner fit contains a match in both train and validation.")
+                     inner_prob = fit_one(
+                         X[model_name][inner_train_pos],
+                         y[inner_train_pos],
+@@ -273,7 +280,33 @@
+                         call_rows,
+                         warning_rows,
+                     )
+-                    inner_pred[~is_inner_train] = inner_prob
++                    inner_pred[is_inner_valid] = inner_prob
++                    inner_prediction_counts[is_inner_valid] += 1
++                incorrect_coverage = int((inner_prediction_counts != 1).sum())
++                nonfinite_predictions = int((~np.isfinite(inner_pred)).sum())
++                inner_coverage_rows.append({
++                    "model": model_name,
++                    "outer_fold": fold,
++                    "C": C,
++                    "n_outer_training_points": int(len(train_pos)),
++                    "min_predictions_per_point": int(inner_prediction_counts.min()),
++                    "max_predictions_per_point": int(inner_prediction_counts.max()),
++                    "points_with_prediction_count_not_one": incorrect_coverage,
++                    "nonfinite_inner_predictions": nonfinite_predictions,
++                })
++                add_check(
++                    f"outer_{fold}_{model_name}_C_{C}_inner_prediction_once",
++                    0, incorrect_coverage,
++                    "Count actual assignments: each outer-training point must receive exactly one inner validation prediction.",
++                )
++                add_check(
++                    f"outer_{fold}_{model_name}_C_{C}_inner_predictions_finite",
++                    0, nonfinite_predictions,
++                )
++                if incorrect_coverage or nonfinite_predictions:
++                    pd.DataFrame(inner_coverage_rows).to_csv(CV_DIR / "inner_prediction_coverage.csv", index=False)
++                    pd.DataFrame(checks).to_csv(CV_DIR / "cv_checks.csv", index=False)
++                    raise RuntimeError("Invalid inner out-of-fold coverage; C selection was stopped.")
+                 score = brier(inner_pred, y[train_pos])
+                 scores.append(score)
+                 inner_rows.append({
+@@ -310,6 +343,7 @@
+             )
+             proba[model_name][valid_pos] = final_prob
+ 
++    pd.DataFrame(inner_coverage_rows).to_csv(CV_DIR / "inner_prediction_coverage.csv", index=False)
+     pd.DataFrame(inner_rows)[
+         ["model", "outer_fold", "C", "inner_pooled_brier", "selected"]
+     ].to_csv(CV_DIR / "inner_tuning_summary.csv", index=False)
+@@ -434,23 +468,24 @@
+         encoding="utf-8",
+     )
+ 
+-    output_paths = [
+-        "results/execution/guided/cv/outer_folds.csv",
+-        "results/execution/guided/cv/inner_folds.csv",
+-        "results/execution/guided/cv/inner_tuning_summary.csv",
+-        "results/execution/guided/cv/selected_C.csv",
+-        "results/execution/guided/cv/model_calls.csv",
+-        "results/execution/guided/cv/convergence_warnings.csv",
+-        "results/execution/guided/cv/cv_checks.csv",
+-        "results/execution/guided/cv/environment.json",
+-        "results/execution/guided/predictions/oof_predictions.csv",
+-        "results/execution/guided/metrics/main_brier.csv",
+-        "results/execution/guided/metrics/per_fold_brier.csv",
+-        "results/execution/guided/metrics/per_match_brier.csv",
+-    ]
++    output_paths = [str(path.relative_to(ROOT)) for path in [
++        CV_DIR / "outer_folds.csv",
++        CV_DIR / "inner_folds.csv",
++        CV_DIR / "inner_tuning_summary.csv",
++        CV_DIR / "inner_prediction_coverage.csv",
++        CV_DIR / "selected_C.csv",
++        CV_DIR / "model_calls.csv",
++        CV_DIR / "convergence_warnings.csv",
++        CV_DIR / "cv_checks.csv",
++        CV_DIR / "environment.json",
++        PRED_DIR / "oof_predictions.csv",
++        METRIC_DIR / "main_brier.csv",
++        METRIC_DIR / "per_fold_brier.csv",
++        METRIC_DIR / "per_match_brier.csv",
++    ]]
+ 
+     (CV_DIR / "model_call_log.md").write_text(
+-        "# Model-call log — guided fitting stage\n\n"
++        f"# Model-call log — {RUN_ID} fitting stage\n\n"
+         f"- Model: `sklearn.linear_model.LogisticRegression` version `{sklearn.__version__}` "
+         "(scikit-learn), default penalty with `l1_ratio=0.0` (equivalent L2), "
+         "lbfgs solver, `max_iter=1000`, with `StandardScaler` fitted on each training fold only.\n"
+@@ -461,8 +496,8 @@
+         "- Seeds: none used; no randomness in folds or solver.\n"
+         f"- Outputs: {len(call_rows)} pipeline fits logged in `cv/model_calls.csv`; "
+         f"{n_convergence} convergence warnings in `cv/convergence_warnings.csv`.\n"
+-        "- Results: `results/execution/guided/predictions/oof_predictions.csv` and "
+-        "`results/execution/guided/metrics/main_brier.csv`.\n",
++        f"- Results: `{(PRED_DIR / 'oof_predictions.csv').relative_to(ROOT)}` and "
++        f"`{(METRIC_DIR / 'main_brier.csv').relative_to(ROOT)}`.\n",
+         encoding="utf-8",
+     )
+ 

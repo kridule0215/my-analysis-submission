@@ -1,0 +1,4 @@
+metric,main_value,sensitivity_value,difference_sensitivity_minus_main,main_path,main_script,sensitivity_path,sensitivity_script
+Brier_M0,0.2143599471364103,0.2122423401999971,-0.002117606936413191,results/execution/guided/metrics/main_brier.csv,src/03_fit_models.py,results/execution/guided/sensitivity/brier_excluding_anomaly.csv,src/05_sensitivity.py
+Brier_M1,0.21438970588173684,0.21225784372588336,-0.002131862155853481,results/execution/guided/metrics/main_brier.csv,src/03_fit_models.py,results/execution/guided/sensitivity/brier_excluding_anomaly.csv,src/05_sensitivity.py
+Delta,2.9758745326541325e-05,1.5503525886251257e-05,-1.4255219440290068e-05,results/execution/guided/metrics/main_brier.csv,src/03_fit_models.py,results/execution/guided/sensitivity/brier_excluding_anomaly.csv,src/05_sensitivity.py

@@ -1,0 +1,30 @@
+{
+  "trace_type": "Structural test with placeholder probabilities; no model estimates",
+  "source": "03_fit_models.py",
+  "fit_call_count": 130,
+  "inner_calls": 120,
+  "inner_calls_matching_correct_splits": 120,
+  "outer_calls_matching_correct_splits": 10,
+  "inner_prediction_multiplicities": [
+    [
+      1,
+      1
+    ]
+  ],
+  "builder_self_checks_pass_with_placeholder_predictions": true,
+  "builder_self_check_count": 126,
+  "first_inner_call": {
+    "model": "M0",
+    "stage": "inner_tuning",
+    "outer_fold": 1,
+    "inner_fold": 1,
+    "C": 0.01,
+    "actual_training_rows": 3843,
+    "expected_training_rows": 3843,
+    "actual_prediction_rows": 1879,
+    "expected_prediction_rows": 1879,
+    "training_array_matches": true,
+    "prediction_array_matches": true,
+    "training_target_matches": true
+  }
+}

@@ -1,0 +1,31 @@
+run,area,choice,evidence_path
+guided,Target,Derived set winner from the single nonzero set_victor row; y_set_p1 = 1 if winner is player slot 1,my-analysis/results/execution/guided/audit/analysis_choices.md
+guided,Row exclusion,"First five points of each match excluded from both models; 7,284 -> 7,129",my-analysis/results/execution/guided/features/analysis_choices.md
+guided,Feature families,"Point-state dummies (reference 0-0), regular-game group (reference early), set-point owner, tie-break state and set-point owner, games/sets/server, prior_share, roll5_share (M1)",my-analysis/results/execution/guided/features/analysis_choices.md
+guided,Interactions,"reg_group x server (4), reg_group x set_point (8), tb_point_diff x server (1), tb_state x tb_set_point (4)",my-analysis/results/execution/guided/features/analysis_choices.md
+guided,Preprocessing,StandardScaler fitted on all predictor columns inside each training fold only,my-analysis/results/execution/guided/cv/environment.json
+guided,Solver,"lbfgs, max_iter=1000, scikit-learn default tol, default penalty with l1_ratio=0.0 (L2)",my-analysis/results/execution/guided/cv/model_call_log.md
+guided,Tuning,Pooled inner-validation Brier; smaller C wins ties within 1e-12,my-analysis/results/execution/guided/cv/environment.json
+guided,Bootstrap,"5,000 paired replicates, seed 20261206, 31 matches with replacement via rng.integers, multiplicity preserved",my-analysis/results/execution/guided/uncertainty/bootstrap_summary.json
+guided,Sensitivity,Exclude whole match_18; preserve saved outer and inner folds; refit and retune,my-analysis/results/execution/guided/sensitivity/summary.json
+guided,Verification,"Computational Brier recheck, Excel workbook with formulas and cached values, manual game/set checks",my-analysis/results/execution/verification/
+autonomous,Target,Derived set winner from the single nonzero set_victor row; y_set_p1 = 1 if winner is player slot 1,my-analysis-autonomous/results/execution/autonomous/choices.md
+autonomous,Row exclusion,"First five points of each match excluded from both models; 7,284 -> 7,129",my-analysis-autonomous/results/execution/autonomous/choices.md
+autonomous,Feature families,"Point-state dummies (reference 0-0), regular-game group (reference early), set-point owner, tie-break state and set-point owner, games/sets/server, prior_share, roll5_share (M1)",my-analysis-autonomous/results/execution/autonomous/choices.md
+autonomous,Interactions,"reg_group x server (4), reg_group x set_point (8), tb_point_diff x server (1), tb_state x tb_set_point (4); no triple crossing",my-analysis-autonomous/results/execution/autonomous/choices.md
+autonomous,Preprocessing,"StandardScaler on 11 continuous columns only; one-hot dummies, server_p1, is_tiebreak, is_deciding_set and interactions left unscaled",my-analysis-autonomous/results/execution/autonomous/metrics/model_spec.json
+autonomous,Solver,"lbfgs, max_iter=20000, tol=1e-8, penalty='l2', fit_intercept=True, class_weight=None",my-analysis-autonomous/results/execution/autonomous/metrics/model_spec.json
+autonomous,Tuning,Pooled inner-validation Brier; exact smaller C wins,my-analysis-autonomous/results/execution/autonomous/choices.md
+autonomous,Bootstrap,"5,000 paired replicates, seed 20261206, 31 matches with replacement via rng.choice, multiplicity preserved",my-analysis-autonomous/results/execution/autonomous/uncertainty/bootstrap_settings.json
+autonomous,Sensitivity,Exclude whole match_18; preserve saved folds; refit and retune,my-analysis-autonomous/results/execution/autonomous/sensitivity/sensitivity_spec.json
+autonomous,Verification,Independent Brier recheck and reproducibility checks; Excel and manual checks pending student,my-analysis-autonomous/results/execution/autonomous/verification/brier_recheck.csv
+fresh,Target,Derived set winner from the single nonzero set_victor row; y_set_p1 = 1 if winner is player slot 1,my-analysis-fresh-session/results/execution/fresh_session/audit/data_README.md
+fresh,Row exclusion,"First five points of each match excluded from both models; 7,284 -> 7,129",my-analysis-fresh-session/results/execution/fresh_session/report.md
+fresh,Feature families,"Point-state dummies (reference 0-0), regular-game group (reference early), set-point owner, tie-break state and set-point owner, games/sets/server, prior_share, roll5_share (M1)",my-analysis-fresh-session/results/execution/fresh_session/audit/feature_dictionary.csv
+fresh,Interactions,"reg_group x server (4), reg_group x set_point (8), tb_point_diff x server (1), tb_state x tb_set_point (4)",my-analysis-fresh-session/results/execution/fresh_session/audit/feature_dictionary.csv
+fresh,Preprocessing,StandardScaler fitted on all predictor columns inside each training fold only,my-analysis-fresh-session/results/execution/fresh_session/model_log/model_specification.md
+fresh,Solver,"lbfgs, max_iter=5000, scikit-learn default tol, l1_ratio=0 (L2)",my-analysis-fresh-session/results/execution/fresh_session/model_log/model_specification.md
+fresh,Tuning,Pooled inner-validation Brier; exact smaller C wins,my-analysis-fresh-session/results/execution/fresh_session/model_log/model_specification.md
+fresh,Bootstrap,"5,000 paired replicates, seed 20261206, 31 matches with replacement via rng.integers, multiplicity preserved",my-analysis-fresh-session/results/execution/fresh_session/uncertainty/bootstrap_summary.json
+fresh,Sensitivity,Exclude whole match_18; preserve saved folds; refit and retune,my-analysis-fresh-session/results/execution/fresh_session/sensitivity/sensitivity_summary.json
+fresh,Verification,Reproducibility checks and independent Brier recheck; Excel and manual checks pending student,my-analysis-fresh-session/results/execution/fresh_session/model_log/agent_calls.jsonl

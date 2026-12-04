@@ -1,0 +1,13 @@
+{
+  "method": "paired match bootstrap of saved out-of-fold losses",
+  "N_matches": 31,
+  "replicates": 5000,
+  "seed": 20261206,
+  "sampling": "N match IDs with replacement per replicate",
+  "multiplicity": "preserved; all saved OOF rows of a drawn match enter each time",
+  "pairing": "same drawn multiset used for M0 and M1",
+  "refit": false,
+  "retune": false,
+  "regenerate_folds": false,
+  "interval": "2.5th and 97.5th percentiles of Delta"
+}

@@ -1,0 +1,7 @@
+column,observed,expected,pass
+server,"[1, 2]","[1, 2]",True
+point_victor,"[1, 2]","[1, 2]",True
+set_victor,"[0, 1, 2]","[0, 1, 2]",True
+set_no,"[1, 2, 3, 4, 5]","[1, 2, 3, 4, 5]",True
+p1_score,"['0', '1', '15', '2', '3', '30', '4', '40', '5', '6', '7', '8', '9', 'AD']",regular labels plus numeric tie-break points,True
+p2_score,"['0', '1', '10', '15', '2', '3', '30', '4', '40', '5', '6', '7', '8', '9', 'AD']",regular labels plus numeric tie-break points,True

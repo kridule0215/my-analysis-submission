@@ -1,0 +1,59 @@
+feature,models,definition
+psr__0-15,"M0,M1",point_state_reg dummy: 0-15 vs reference 0-0; tie-break rows 0
+psr__0-30,"M0,M1",point_state_reg dummy: 0-30 vs reference 0-0; tie-break rows 0
+psr__0-40,"M0,M1",point_state_reg dummy: 0-40 vs reference 0-0; tie-break rows 0
+psr__15-0,"M0,M1",point_state_reg dummy: 15-0 vs reference 0-0; tie-break rows 0
+psr__15-15,"M0,M1",point_state_reg dummy: 15-15 vs reference 0-0; tie-break rows 0
+psr__15-30,"M0,M1",point_state_reg dummy: 15-30 vs reference 0-0; tie-break rows 0
+psr__15-40,"M0,M1",point_state_reg dummy: 15-40 vs reference 0-0; tie-break rows 0
+psr__30-0,"M0,M1",point_state_reg dummy: 30-0 vs reference 0-0; tie-break rows 0
+psr__30-15,"M0,M1",point_state_reg dummy: 30-15 vs reference 0-0; tie-break rows 0
+psr__30-30,"M0,M1",point_state_reg dummy: 30-30 vs reference 0-0; tie-break rows 0
+psr__30-40,"M0,M1",point_state_reg dummy: 30-40 vs reference 0-0; tie-break rows 0
+psr__40-0,"M0,M1",point_state_reg dummy: 40-0 vs reference 0-0; tie-break rows 0
+psr__40-15,"M0,M1",point_state_reg dummy: 40-15 vs reference 0-0; tie-break rows 0
+psr__40-30,"M0,M1",point_state_reg dummy: 40-30 vs reference 0-0; tie-break rows 0
+psr__40-40,"M0,M1",point_state_reg dummy: 40-40 vs reference 0-0; tie-break rows 0
+psr__AD-40,"M0,M1",point_state_reg dummy: AD-40 vs reference 0-0; tie-break rows 0
+psr__40-AD,"M0,M1",point_state_reg dummy: 40-AD vs reference 0-0; tie-break rows 0
+rgg__thirty,"M0,M1",reg_state_group dummy: thirty vs reference early; tie-break rows 0
+rgg__forty,"M0,M1",reg_state_group dummy: forty vs reference early; tie-break rows 0
+rgg__deuce,"M0,M1",reg_state_group dummy: deuce vs reference early; tie-break rows 0
+rgg__advantage,"M0,M1",reg_state_group dummy: advantage vs reference early; tie-break rows 0
+p1_games,"M0,M1",absolute games won by player1 in the current set at the start of the point
+p2_games,"M0,M1",absolute games won by player2 in the current set at the start of the point
+p1_sets,"M0,M1",absolute completed sets won by player1 before the point
+p2_sets,"M0,M1",absolute completed sets won by player2 before the point
+set_no,"M0,M1",set index
+server_p1,"M0,M1",1 if player1 serves at the start of the point
+is_tiebreak,"M0,M1",1 if the current game is a tie-break (games 6-6)
+is_deciding_set,"M0,M1",1 if set_no == 5
+tb_target_T,"M0,M1","7 in sets 1-4, 10 in set 5"
+tb_p1_points,"M0,M1",tie-break points for player1 at the start of the point; 0 outside tie-breaks
+tb_p2_points,"M0,M1",tie-break points for player2 at the start of the point; 0 outside tie-breaks
+tb_point_diff,"M0,M1",tb_p1_points - tb_p2_points
+spo__p1,"M0,M1",set_point_owner dummy: p1 vs reference none; regular games only
+spo__p2,"M0,M1",set_point_owner dummy: p2 vs reference none; regular games only
+rgg__thirty_x_server,"M0,M1",reg_state_group dummy thirty x server_p1
+rgg__forty_x_server,"M0,M1",reg_state_group dummy forty x server_p1
+rgg__deuce_x_server,"M0,M1",reg_state_group dummy deuce x server_p1
+rgg__advantage_x_server,"M0,M1",reg_state_group dummy advantage x server_p1
+rgg__thirty_x_spo__p1,"M0,M1",reg_state_group dummy x set_point_owner dummy (thirty_x_spo__p1)
+rgg__thirty_x_spo__p2,"M0,M1",reg_state_group dummy x set_point_owner dummy (thirty_x_spo__p2)
+rgg__forty_x_spo__p1,"M0,M1",reg_state_group dummy x set_point_owner dummy (forty_x_spo__p1)
+rgg__forty_x_spo__p2,"M0,M1",reg_state_group dummy x set_point_owner dummy (forty_x_spo__p2)
+rgg__deuce_x_spo__p1,"M0,M1",reg_state_group dummy x set_point_owner dummy (deuce_x_spo__p1)
+rgg__deuce_x_spo__p2,"M0,M1",reg_state_group dummy x set_point_owner dummy (deuce_x_spo__p2)
+rgg__advantage_x_spo__p1,"M0,M1",reg_state_group dummy x set_point_owner dummy (advantage_x_spo__p1)
+rgg__advantage_x_spo__p2,"M0,M1",reg_state_group dummy x set_point_owner dummy (advantage_x_spo__p2)
+tbs__one_at_target,"M0,M1",tb_state_group dummy: one_at_target vs reference early; tie-break rows only
+tbs__both_at_target,"M0,M1",tb_state_group dummy: both_at_target vs reference early; tie-break rows only
+tbsp__p1,"M0,M1",tb_set_point_owner dummy: p1 vs reference none; tie-break rows only
+tbsp__p2,"M0,M1",tb_set_point_owner dummy: p2 vs reference none; tie-break rows only
+tb_point_diff_x_server,"M0,M1",tb_point_diff x server_p1
+tbs__one_at_target_x_tbsp__p1,"M0,M1",tb_state_group dummy x tb_set_point_owner dummy (one_at_target_x_tbsp__p1)
+tbs__one_at_target_x_tbsp__p2,"M0,M1",tb_state_group dummy x tb_set_point_owner dummy (one_at_target_x_tbsp__p2)
+tbs__both_at_target_x_tbsp__p1,"M0,M1",tb_state_group dummy x tb_set_point_owner dummy (both_at_target_x_tbsp__p1)
+tbs__both_at_target_x_tbsp__p2,"M0,M1",tb_state_group dummy x tb_set_point_owner dummy (both_at_target_x_tbsp__p2)
+prior_share,"M0,M1",strictly earlier player1 point wins / strictly earlier completed points in the match
+roll5_share,M1 only,"mean of previous five completed point outcomes in the match (1 player1, 0 player2)"

@@ -1,0 +1,18 @@
+run,item,detail,status
+guided,Full prompt texts,Only stage summaries in model_call_log.md; no complete prompt archive,unavailable
+guided,Exact AI-model attribution for every stage,Selector history unverified; Big Pickle declared only in later-stage logs,unavailable
+guided,Consolidated run report,Stage-level logs exist; no single end-to-end report,unavailable
+guided,Performer of the Excel and manual-check workbooks,Now recorded in the workbooks and in manual_checks.md (Kristal),resolved
+autonomous,Excel Brier workbook,Only input CSV and instructions are present,unavailable
+autonomous,Sign-off on manual checks,Candidates and evidence prepared; conclusions pending,pending
+autonomous,Bootstrap draw table,Not saved; draws reconstructed from seed and rng.choice and matched exactly,reconstructed
+autonomous,Bootstrap checks file,Not saved; comparison recomputed interval and replicate consistency,unavailable
+autonomous,Per-fit n_iter log,Not saved,unavailable
+fresh,Full prompt texts,Only prompt summaries in agent_calls.jsonl,unavailable
+fresh,Bootstrap draw table,Not saved; draws reconstructed from seed and rng.integers and matched exactly,reconstructed
+fresh,Excel Brier recomputation,Not performed,pending
+fresh,Manual point/set checks,Not performed,pending
+fresh,Inner prediction coverage file,Not saved as a separate file; cv_checks has 9 rows,unavailable
+all,Original non-pseudonymised dataset,Not present in any workspace; not required by the assignment,not required
+all,External validation cohort,No external dataset used or required,not required
+all,Tournament field,Absent from the CSV; one-tournament expectation unverifiable,unavailable

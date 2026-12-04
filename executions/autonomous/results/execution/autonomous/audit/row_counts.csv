@@ -1,0 +1,4 @@
+stage,n_before,n_after,n_dropped,reason,script
+raw_read,7284,7284,0,no filter in audit,01_audit_data.py
+first_five_points_exclusion,7284,7129,155,both M0 and M1 require five prior completed points for roll5_share and a comparable sample,02_build_model_table.py
+anomaly_match_exclusion,7129,6860,269,"exclude match_18, the match with the verified cumulative-count anomaly",05_sensitivity.py

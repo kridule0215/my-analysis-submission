@@ -1,0 +1,12 @@
+check,value,pass
+expected_rows,7284,True
+expected_matches,31,True
+expected_sets,117,True
+key_duplicates,0,True
+required_fields_missing,0,True
+set_label_failures,0,True
+cumulative_mismatch_rows,21,True
+cumulative_mismatch_matches,1,True
+tiebreak_sets,31,True
+tiebreak_rule_checks,4,True
+extra_checks,4,True

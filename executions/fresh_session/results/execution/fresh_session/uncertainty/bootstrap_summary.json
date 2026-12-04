@@ -1,0 +1,13 @@
+{
+  "run_id": "fresh_session",
+  "n_matches": 31,
+  "n_replicates": 5000,
+  "seed": 20261206,
+  "rng": "numpy.random.default_rng (PCG64)",
+  "percentile_method": "numpy.percentile default (linear interpolation)",
+  "point_B_M0": 0.21435994713641032,
+  "point_B_M1": 0.21438970588173575,
+  "point_Delta": 2.9758745325431102e-05,
+  "delta_p2_5": -0.0002458398431449918,
+  "delta_p97_5": 0.0003091390301426797
+}

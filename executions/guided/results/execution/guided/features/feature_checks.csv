@@ -1,0 +1,31 @@
+check,expected,observed,pass,detail
+rows_after,7129,7129,True,7284 - 31 matches * 5 excluded points
+eligible_matches,31,31,True,
+eligible_sets,117,117,True,
+first_five_excluded_per_match,31,31,True,
+M1_predictors_exact_superset,True,True,True,
+predictor_names_unique,True,True,True,
+model_columns_unique,0,0,True,
+model_table_predictor_count_M0,57,57,True,
+model_table_predictor_count_M1,58,58,True,
+forbidden_columns_absent,[],[],True,
+duplicate_model_point_keys,0,0,True,
+prior_share_excludes_current_point,True,True,True,
+roll5_excludes_current_point,True,True,True,
+history_resets_between_matches,True,True,True,
+no_future_lag_columns_used,True,True,True,
+no_nan_predictors,0,0,True,
+regular_score_pairs_valid,0,0,True,
+point_state_at_most_one_on_regular_rows,0,0,True,"Reference categories are all-zero by design, so exactly-one is not expected."
+point_state_zero_rows_are_reference_0_0,True,True,True,All-zero rows must be exactly the 0-0 reference state.
+point_state_all_zero_on_tiebreak_rows,True,True,True,
+reg_group_at_most_one_on_regular_rows,0,0,True,
+reg_group_zero_rows_are_reference_early,True,True,True,All-zero rows must be exactly the early reference group.
+reg_group_all_zero_on_tiebreak_rows,True,True,True,
+tb_group_at_most_one_on_tiebreak_rows,0,0,True,Only the two non-reference tie-break dummies are checked; interactions are separate features.
+tb_group_zero_rows_are_reference_tb_early,True,True,True,All-zero rows must be exactly tb_early under the T-1 rule.
+tb_group_all_zero_on_regular_rows,True,True,True,
+no_simultaneous_set_point_owners,0,0,True,
+target_constant_within_sets,True,True,True,
+stored_cumulatives_not_in_model,True,True,True,
+four_approved_tiebreak_examples,True,True,True,

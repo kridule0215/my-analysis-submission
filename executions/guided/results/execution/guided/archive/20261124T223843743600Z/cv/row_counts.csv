@@ -1,0 +1,2 @@
+stage,rows_before,rows_after,reason
+model_fitting,7129,7129,"No filters, merges or drops; verified model table and predictor lists used unchanged."

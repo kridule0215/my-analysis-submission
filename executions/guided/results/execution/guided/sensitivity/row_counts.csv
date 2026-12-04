@@ -1,0 +1,2 @@
+stage,rows_before,rows_after,matches_before,matches_after,rows_excluded,reason
+sensitivity_excluding_match_18,7129,6860,31,30,269,Exclude all eligible rows of match_18 because the guided audit localises the cumulative-count anomaly to that whole match; only that match is excluded.

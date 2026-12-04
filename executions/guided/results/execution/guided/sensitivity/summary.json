@@ -1,0 +1,161 @@
+{
+  "script": "src/05_sensitivity.py",
+  "run_id": "guided",
+  "generated_at_utc": "2026-11-26T14:59:17.923039+00:00",
+  "stage": "Guided sensitivity analysis excluding match_18 with preserved folds.",
+  "excluded_match": "match_18",
+  "rows_before": 7129,
+  "rows_after": 6860,
+  "rows_excluded": 269,
+  "matches_before": 31,
+  "matches_after": 30,
+  "exclusion_reason": "Whole verified anomaly match excluded; only match_18.",
+  "selected_C": {
+    "M0": {
+      "1": 0.1,
+      "2": 0.01,
+      "3": 0.01,
+      "4": 0.01,
+      "5": 0.01
+    },
+    "M1": {
+      "1": 0.1,
+      "2": 0.01,
+      "3": 0.01,
+      "4": 0.01,
+      "5": 0.01
+    }
+  },
+  "computed": {
+    "Brier_M0": 0.2122423401999971,
+    "Brier_M1": 0.21225784372588336,
+    "Delta": 1.5503525886251257e-05
+  },
+  "comparison_with_main": {
+    "Brier_M0": {
+      "main": 0.2143599471364103,
+      "sensitivity": 0.2122423401999971,
+      "difference": -0.002117606936413191
+    },
+    "Brier_M1": {
+      "main": 0.21438970588173684,
+      "sensitivity": 0.21225784372588336,
+      "difference": -0.002131862155853481
+    },
+    "Delta": {
+      "main": 2.9758745326541325e-05,
+      "sensitivity": 1.5503525886251257e-05,
+      "difference": -1.4255219440290068e-05
+    }
+  },
+  "independent_brier": {
+    "computed": {
+      "Brier_M0": 0.2122423401999971,
+      "Brier_M1": 0.21225784372588338,
+      "Delta": 1.5503525886279013e-05
+    },
+    "checks": {
+      "unique_point_keys": true,
+      "binary_target": true,
+      "valid_probabilities": true,
+      "saved_point_losses_match": true,
+      "one_outer_fold_per_match": true,
+      "metrics_match": true
+    },
+    "all_checks_pass": true
+  },
+  "all_checks_pass": true,
+  "check_count": 387,
+  "failed_checks": [],
+  "n_estimator_fits": 130,
+  "convergence_warning_count": 0,
+  "package_versions": {
+    "python": "3.14.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1"
+  },
+  "seeds": {
+    "random_seed": null,
+    "note": "No randomness used; saved folds and lbfgs solver are deterministic."
+  },
+  "provenance": {
+    "ai_assistant": {
+      "name": "Big Pickle",
+      "provider_id": "opencode",
+      "model_id": "big-pickle",
+      "version": "not available in this session",
+      "role": "AI assistant implementing this approved stage; not a statistical estimator"
+    },
+    "statistical_estimator": {
+      "name": "sklearn.linear_model.LogisticRegression",
+      "version": "1.9.1",
+      "penalty": "default with l1_ratio=0.0 (equivalent L2)",
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "preprocessing": "sklearn.preprocessing.StandardScaler fitted inside each training fold",
+      "pipeline": "sklearn.pipeline.Pipeline(StandardScaler, LogisticRegression)"
+    },
+    "relevant_prompt": "Implement the guided sensitivity stage only: exclude the whole verified anomaly match, preserve saved folds, validate per-context joins and training classes, refit/retune using corrected inner-CV logic, recompute Brier independently, compare with main results, and run no bootstrap/autonomous/fresh-session stage.",
+    "estimator_outputs": {
+      "fit_log": "results/execution/guided/sensitivity/model_calls.csv",
+      "probabilities": "results/execution/guided/sensitivity/oof_predictions.csv",
+      "metrics": "results/execution/guided/sensitivity/brier_excluding_anomaly.csv"
+    }
+  },
+  "analysis_choices": [
+    "Excluded all eligible rows of match_18, not only its 21 inconsistent rows; no other exclusion.",
+    "Preserved saved outer and inner assignments; no GroupKFold regeneration.",
+    "Joined inner folds per outer-fold context using outer-fold plus point keys; complete context coverage required.",
+    "Required both target classes in every actual outer and inner training set; validation sets may be single-class.",
+    "Refitted and retuned M0/M1 with unchanged features, C grid, tie rule and corrected inner-CV mask logic.",
+    "Used pooled point-level Brier as the primary sensitivity metric.",
+    "Interpreted differences as dependence on including match_18; no causal claim about the stored-count anomaly.",
+    "No sensitivity bootstrap, autonomous run or fresh-session run."
+  ],
+  "stage_limits": {
+    "bootstrap_run": false,
+    "autonomous_run": false,
+    "fresh_session_run": false,
+    "folds_regenerated": false,
+    "raw_data_modified": false,
+    "model_table_modified": false,
+    "predictor_lists_modified": false,
+    "audit_or_feature_outputs_modified": false,
+    "main_fitting_outputs_modified": false,
+    "plan_modified": false,
+    "AGENTS_modified": false,
+    "mistakes_md_modified": false
+  },
+  "input_sha256": {
+    "model_table": "9dc50ba5ee5ab8bbe37cdd4699a48da2f13b78ff1356c44e979d95ebca0cf77d",
+    "predictor_lists": "08ff5c6b91735ae2b392f88c88c69a3e68ae364367df7be42156678555980e90",
+    "outer_folds": "3f5e2f8d2c38ca048cb74a0df2572213ac79044ef416c440fefbdcc476c03296",
+    "inner_folds": "b50c4627528411dec092c076fb057c7412dc63e6c73a7ad0a4465114aeba1e74",
+    "main_brier": "054463ea91b150e021ac59aea7f60b75a300ea3dd768ca3baf4ee5f962c715b5"
+  },
+  "output_paths": [
+    "results/execution/guided/sensitivity/row_counts.csv",
+    "results/execution/guided/sensitivity/excluded_match_evidence.md",
+    "results/execution/guided/sensitivity/outer_folds_preserved.csv",
+    "results/execution/guided/sensitivity/inner_folds_preserved.csv",
+    "results/execution/guided/sensitivity/inner_tuning_summary.csv",
+    "results/execution/guided/sensitivity/inner_prediction_coverage.csv",
+    "results/execution/guided/sensitivity/selected_C.csv",
+    "results/execution/guided/sensitivity/model_calls.csv",
+    "results/execution/guided/sensitivity/convergence_warnings.csv",
+    "results/execution/guided/sensitivity/oof_predictions.csv",
+    "results/execution/guided/sensitivity/per_fold_brier.csv",
+    "results/execution/guided/sensitivity/per_match_brier.csv",
+    "results/execution/guided/sensitivity/brier_excluding_anomaly.csv",
+    "results/execution/guided/sensitivity/comparison_with_main.csv",
+    "results/execution/guided/sensitivity/independent_brier.csv",
+    "results/execution/guided/sensitivity/independent_brier_summary.json",
+    "results/execution/guided/sensitivity/sensitivity_checks.csv",
+    "results/execution/guided/sensitivity/summary.json",
+    "results/execution/guided/sensitivity/README.md",
+    "results/execution/guided/sensitivity/model_call_log.md"
+  ]
+}

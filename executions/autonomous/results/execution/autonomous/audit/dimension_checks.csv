@@ -1,0 +1,7 @@
+check,expected,observed,pass
+rows,7284,7284,True
+matches,31,31,True
+sets,117,117,True
+point_order_1_to_n_within_match,True,True,True
+game_order_1_to_max_within_set,True,True,True
+tournament_column_present,False,False,True

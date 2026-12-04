@@ -1,0 +1,10 @@
+{
+  "submission_root": ".",
+  "_comment": [
+    "Location of the directory that contains executions/ and comparison/.",
+    "A relative value is resolved against the parent of comparison/.",
+    "The environment variable TENNIS_SUBMISSION_ROOT overrides this file.",
+    "This file exists so the comparison code can be pointed at a disposable",
+    "workspace without editing any Python source."
+  ]
+}

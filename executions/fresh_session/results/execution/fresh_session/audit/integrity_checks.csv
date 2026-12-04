@@ -1,0 +1,12 @@
+check,n_checked,n_failures,pass,detail
+games_columns_vs_game_winners,117,0,True,
+sets_columns_vs_set_winners,31,0,True,
+server_slot_coding_via_technical_columns,7284,0,True,
+set_point_rule_vs_set_ending_rows,117,0,True,
+player_columns_constant_within_match,31,0,True,
+sets_columns_constant_within_set,117,0,True,
+game_victor_only_on_last_game_point,1188,0,True,
+advantage_score_domain,7284,0,True,
+tiebreak_games_identified,117,0,True,31 tie-break games in 31 sets
+matches_with_fewer_than_three_sets,31,1,True,match_19:2
+tournament_column_present,46,0,True,absent; one-tournament assumption cannot be confirmed

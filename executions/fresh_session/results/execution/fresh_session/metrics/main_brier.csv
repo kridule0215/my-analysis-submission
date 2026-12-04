@@ -1,0 +1,7 @@
+metric,value
+n_points,7129
+n_matches,31
+B_M0,0.21435994713641032
+B_M1,0.21438970588173575
+Delta,2.9758745325431102e-05
+Delta_definition,B_M1 - B_M0

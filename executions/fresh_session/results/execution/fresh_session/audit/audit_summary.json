@@ -1,0 +1,65 @@
+{
+  "run_id": "fresh_session",
+  "n_rows": 7284,
+  "n_columns": 46,
+  "n_matches": 31,
+  "n_sets": 117,
+  "duplicate_keys": 0,
+  "missing_in_analysis_columns": {
+    "match_id": 0,
+    "set_no": 0,
+    "game_no": 0,
+    "point_no": 0,
+    "p1_score": 0,
+    "p2_score": 0,
+    "point_victor": 0,
+    "set_victor": 0,
+    "game_victor": 0,
+    "server": 0,
+    "p1_sets": 0,
+    "p2_sets": 0,
+    "p1_games": 0,
+    "p2_games": 0,
+    "p1_points_won": 0,
+    "p2_points_won": 0
+  },
+  "code_domains": {
+    "point_victor": [
+      "1",
+      "2"
+    ],
+    "set_victor": [
+      "0",
+      "1",
+      "2"
+    ],
+    "game_victor": [
+      "0",
+      "1",
+      "2"
+    ],
+    "server": [
+      "1",
+      "2"
+    ],
+    "set_no": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "matches_with_non_monotonic_point_no": 0,
+  "matches_with_non_monotonic_set_game": 0,
+  "sets_with_wrong_nonzero_set_victor_count": 0,
+  "sets_with_nonconstant_target": 0,
+  "cumulative_mismatch_rows": 21,
+  "n_tiebreak_games": 31,
+  "n_sets_with_tiebreak": 31,
+  "n_tiebreak_rows": 375,
+  "tiebreak_synthetic_checks_passed": true,
+  "observed_tiebreak_formats_all_valid": true,
+  "integrity_checks_all_passed": true,
+  "sha256": "534318d27751adc1579d420c7fe30dbce878151fa9d53620872a56ee870379b0"
+}

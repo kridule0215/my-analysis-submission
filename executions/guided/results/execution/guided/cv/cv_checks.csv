@@ -1,0 +1,127 @@
+check,expected,observed,pass,detail
+expected_rows,7129,7129,True,
+M0_predictor_count,57,57,True,
+M1_predictor_count,58,58,True,
+M1_exact_M0_plus_roll5,True,True,True,
+predictor_names_unique,0,0,True,
+predictors_present_in_table,0,0,True,
+target_binary,True,True,True,
+predictor_missing_cells,0,0,True,
+outer_fold_1_no_match_overlap,0,0,True,
+outer_fold_2_no_match_overlap,0,0,True,
+outer_fold_3_no_match_overlap,0,0,True,
+outer_fold_4_no_match_overlap,0,0,True,
+outer_fold_5_no_match_overlap,0,0,True,
+all_points_assigned_outer_fold,0,0,True,
+each_point_one_outer_fold,True,True,True,
+outer_1_inner_1_no_match_overlap,0,0,True,
+outer_1_inner_2_no_match_overlap,0,0,True,
+outer_1_inner_3_no_match_overlap,0,0,True,
+outer_1_inner_coverage,0,0,True,
+outer_2_inner_1_no_match_overlap,0,0,True,
+outer_2_inner_2_no_match_overlap,0,0,True,
+outer_2_inner_3_no_match_overlap,0,0,True,
+outer_2_inner_coverage,0,0,True,
+outer_3_inner_1_no_match_overlap,0,0,True,
+outer_3_inner_2_no_match_overlap,0,0,True,
+outer_3_inner_3_no_match_overlap,0,0,True,
+outer_3_inner_coverage,0,0,True,
+outer_4_inner_1_no_match_overlap,0,0,True,
+outer_4_inner_2_no_match_overlap,0,0,True,
+outer_4_inner_3_no_match_overlap,0,0,True,
+outer_4_inner_coverage,0,0,True,
+outer_5_inner_1_no_match_overlap,0,0,True,
+outer_5_inner_2_no_match_overlap,0,0,True,
+outer_5_inner_3_no_match_overlap,0,0,True,
+outer_5_inner_coverage,0,0,True,
+outer_1_M0_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M0_C_0.01_inner_predictions_finite,0,0,True,
+outer_1_M0_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M0_C_0.1_inner_predictions_finite,0,0,True,
+outer_1_M0_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M0_C_1.0_inner_predictions_finite,0,0,True,
+outer_1_M0_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M0_C_10.0_inner_predictions_finite,0,0,True,
+outer_1_M1_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M1_C_0.01_inner_predictions_finite,0,0,True,
+outer_1_M1_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M1_C_0.1_inner_predictions_finite,0,0,True,
+outer_1_M1_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M1_C_1.0_inner_predictions_finite,0,0,True,
+outer_1_M1_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_1_M1_C_10.0_inner_predictions_finite,0,0,True,
+outer_2_M0_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M0_C_0.01_inner_predictions_finite,0,0,True,
+outer_2_M0_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M0_C_0.1_inner_predictions_finite,0,0,True,
+outer_2_M0_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M0_C_1.0_inner_predictions_finite,0,0,True,
+outer_2_M0_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M0_C_10.0_inner_predictions_finite,0,0,True,
+outer_2_M1_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M1_C_0.01_inner_predictions_finite,0,0,True,
+outer_2_M1_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M1_C_0.1_inner_predictions_finite,0,0,True,
+outer_2_M1_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M1_C_1.0_inner_predictions_finite,0,0,True,
+outer_2_M1_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_2_M1_C_10.0_inner_predictions_finite,0,0,True,
+outer_3_M0_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M0_C_0.01_inner_predictions_finite,0,0,True,
+outer_3_M0_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M0_C_0.1_inner_predictions_finite,0,0,True,
+outer_3_M0_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M0_C_1.0_inner_predictions_finite,0,0,True,
+outer_3_M0_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M0_C_10.0_inner_predictions_finite,0,0,True,
+outer_3_M1_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M1_C_0.01_inner_predictions_finite,0,0,True,
+outer_3_M1_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M1_C_0.1_inner_predictions_finite,0,0,True,
+outer_3_M1_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M1_C_1.0_inner_predictions_finite,0,0,True,
+outer_3_M1_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_3_M1_C_10.0_inner_predictions_finite,0,0,True,
+outer_4_M0_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M0_C_0.01_inner_predictions_finite,0,0,True,
+outer_4_M0_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M0_C_0.1_inner_predictions_finite,0,0,True,
+outer_4_M0_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M0_C_1.0_inner_predictions_finite,0,0,True,
+outer_4_M0_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M0_C_10.0_inner_predictions_finite,0,0,True,
+outer_4_M1_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M1_C_0.01_inner_predictions_finite,0,0,True,
+outer_4_M1_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M1_C_0.1_inner_predictions_finite,0,0,True,
+outer_4_M1_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M1_C_1.0_inner_predictions_finite,0,0,True,
+outer_4_M1_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_4_M1_C_10.0_inner_predictions_finite,0,0,True,
+outer_5_M0_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M0_C_0.01_inner_predictions_finite,0,0,True,
+outer_5_M0_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M0_C_0.1_inner_predictions_finite,0,0,True,
+outer_5_M0_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M0_C_1.0_inner_predictions_finite,0,0,True,
+outer_5_M0_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M0_C_10.0_inner_predictions_finite,0,0,True,
+outer_5_M1_C_0.01_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M1_C_0.01_inner_predictions_finite,0,0,True,
+outer_5_M1_C_0.1_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M1_C_0.1_inner_predictions_finite,0,0,True,
+outer_5_M1_C_1.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M1_C_1.0_inner_predictions_finite,0,0,True,
+outer_5_M1_C_10.0_inner_prediction_once,0,0,True,Count actual assignments: each outer-training point must receive exactly one inner validation prediction.
+outer_5_M1_C_10.0_inner_predictions_finite,0,0,True,
+one_outer_prediction_per_point,0,0,True,
+no_missing_predictions_M0,0,0,True,
+no_missing_predictions_M1,0,0,True,
+identical_observations_both_models,True,True,True,
+M0_predictions_finite,0,0,True,
+M0_probabilities_in_0_1,0,0,True,
+M1_predictions_finite,0,0,True,
+M1_probabilities_in_0_1,0,0,True,
+convergence_warning_count,0,0,True,Any warnings are saved in cv/convergence_warnings.csv for investigation.
+all_warnings_recorded,0,0,True,
+identical_fold_assignments_both_models,True,True,True,

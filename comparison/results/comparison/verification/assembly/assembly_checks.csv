@@ -1,0 +1,8 @@
+check,pass,detail
+assembly_manifest_matches_disk,True,357 listed; missing=0 unlisted=0 hash_mismatch=0
+run_roots_resolve,True,guided=True; autonomous=True; fresh=True
+raw_copies_identical_and_unmodified,True,guided=534318d27751; autonomous=534318d27751; fresh=534318d27751
+core_comparison_outputs_present,True,10/10 present
+historical_manifests_intact_and_equal,True,before=265 after=265 equal=True
+no_absolute_paths_in_python_source,True,offenders=[]
+absolute_paths_only_in_documented_outputs,True,"6 file(s): ['bootstrap_intervals.csv', 'excel_brier_evidence.csv', 'guided_archive_exclusion.csv', 'manual_verification_status.csv', 'metrics_recomputed.csv', 'provenance.csv']"

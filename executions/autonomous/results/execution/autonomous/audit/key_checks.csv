@@ -1,0 +1,2 @@
+check,n_rows,n_unique,n_duplicates,pass
+key_unique_match_set_game_point,7284,7284,0,True

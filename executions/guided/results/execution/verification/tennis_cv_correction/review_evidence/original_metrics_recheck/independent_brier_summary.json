@@ -1,0 +1,23 @@
+{
+  "n_points": 7129,
+  "n_matches": 31,
+  "computed": {
+    "Brier_M0": 0.21539736414755212,
+    "Brier_M1": 0.21541132190406148,
+    "Delta": 1.3957756509364039e-05
+  },
+  "checks": {
+    "unique_point_keys": true,
+    "binary_target": true,
+    "valid_probabilities": true,
+    "saved_point_losses_match": true,
+    "one_outer_fold_per_match": true,
+    "metrics_match": true
+  },
+  "all_checks_pass": true,
+  "sha256_inputs": {
+    "predictions": "3af5a41d2c646d1fc0134021e813171ae4ad502cda5398997c5d0a5a8dceef0e",
+    "metrics": "138303603b78177c79415053795c5dabd5a31d6575f79c028a46d9a0d43b0067"
+  },
+  "scope": "Arithmetic and saved-row integrity only; does not certify the CV algorithm."
+}

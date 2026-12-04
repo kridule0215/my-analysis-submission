@@ -1,0 +1,7 @@
+check,value,pass
+anomaly_match_unique_and_present,match_18,True
+outer_folds_preserved,True,True
+all_rows_predicted_once,6860,True
+nonconverged_fits,0,True
+same_C_grid,4,True
+same_features,58,True

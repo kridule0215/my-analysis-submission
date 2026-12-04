@@ -1,0 +1,17 @@
+item,guided,autonomous,fresh,match,evidence,source,classification
+Target definition,Set winner from the single nonzero set_victor row; y_set_p1=1 if winner is slot 1,Set winner from the single nonzero set_victor row; y_set_p1=1 if winner is slot 1,Set winner from the single nonzero set_victor row; y_set_p1=1 if winner is slot 1,True,declared,audit/analysis_choices.md; choices.md; audit/data_README.md,semantic
+Row-level target values equal after key alignment,reference,True,True,True,computed,model tables,semantic
+Point keys equal after sorting,reference,True,True,True,computed,model tables,semantic
+First five points of each match excluded,Yes; 7284 -> 7129,Yes; 7284 -> 7129,Yes; 7284 -> 7129,True,declared+computed,row counts in each run,semantic
+set_victor=0 treated as non-terminal placeholder,Yes,Yes,Yes,True,declared,analysis_choices.md; choices.md; data_README.md,semantic
+point_state reference category,0-0 (all-zero dummy row),0-0 (all-zero dummy row),0-0 (all-zero dummy row),True,declared+computed,features/analysis_choices.md; choices.md; feature_dictionary.csv,semantic
+reg_state_group reference category,early,early,early,True,declared+computed,features/analysis_choices.md; choices.md; feature_dictionary.csv,semantic
+tb_state_group reference category,tb_early,tb_early,tb_early,True,declared,choices.md; feature_dictionary.csv,semantic
+Tie-break target T,"7 in sets 1-4, 10 in set 5; two-point margin","7 in sets 1-4, 10 in set 5","7 in sets 1-4, 10 in set 5",True,declared+computed,tb_target_T column equality,semantic
+is_deciding_set definition,set_no == 5,set_no == 5,set_no == 5,True,declared+computed,feature value checks,semantic
+M0 predictor count,57,57,57,True,computed,predictor_lists.csv,semantic
+M1 predictor count,58,58,58,True,computed,predictor_lists.csv,semantic
+M1 minus M0,roll5_share,roll5_share,roll5_share,True,computed,predictor_lists.csv,semantic
+Post-outcome columns used as predictors,None; set_victor and source identifiers excluded,None; set_winner in table but not in predictor list,None; raw_row and set_winner excluded,True,computed,predictor_lists.csv,semantic
+Predictor column order,2b3a39b661bd9cd4,549dea0ad56e555b,c776143e55706d50,False,metadata,predictor lists; names and order differ across runs,metadata
+Model-table column count,63,64,63,False,metadata,model tables,metadata

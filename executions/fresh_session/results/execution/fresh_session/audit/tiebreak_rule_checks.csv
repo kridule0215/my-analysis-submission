@@ -1,0 +1,5 @@
+case,set_no,p1_points,p2_points,T,expected_p1_set_point,expected_p2_set_point,observed_p1_set_point,observed_p2_set_point,pass
+ordinary_tb_6_5,1,6,5,7,True,False,True,False,True
+fifth_set_tb_6_5,5,6,5,10,False,False,False,False,True
+fifth_set_tb_9_8,5,9,8,10,True,False,True,False,True
+fifth_set_tb_9_9,5,9,9,10,False,False,False,False,True

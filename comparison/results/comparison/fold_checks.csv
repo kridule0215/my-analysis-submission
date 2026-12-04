@@ -1,0 +1,10 @@
+check,guided,autonomous,fresh,pass,evidence,detail
+outer_fold_assignment_identical,31,31,31,True,computed,match_id -> outer_fold
+inner_fold_assignment_identical,124,124,124,True,computed,"(outer_fold, match_id) -> inner_fold"
+one_outer_fold_per_match,True,True,True,True,computed,each match assigned to exactly one fold
+oof_outer_fold_constant_within_match,True,True,True,True,computed,max distinct folds per match = 1
+inner_folds_cover_outer_training_matches,True,True,True,True,computed,symmetric difference = 0
+inner_folds_exclude_outer_test_matches,True,True,True,True,computed,intersection = 0
+M0_and_M1_share_outer_folds,True,True,True,True,computed,one prediction row per point carries both models
+guided_saved_cv_checks_all_pass,126,,,True,computed,126 saved checks
+fresh_saved_cv_checks_all_pass,,,9,True,computed,9 saved checks

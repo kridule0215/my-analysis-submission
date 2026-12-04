@@ -1,0 +1,23 @@
+setting,guided,autonomous,fresh,evidence
+Estimator,L2 logistic regression,L2 logistic regression,L2 logistic regression,declared
+scikit-learn version,1.9.1,1.9.1,1.9.1,metadata
+Solver,lbfgs,lbfgs,lbfgs,declared
+L2 specification,"default penalty, l1_ratio=0.0","penalty=""l2""",l1_ratio=0,declared
+max_iter,1000,20000,5000,declared
+tol,scikit-learn default (1e-4),1e-8,scikit-learn default (1e-4),declared
+fit_intercept,True,True,True,declared
+class_weight,None (default),None (default),None (default),declared
+Scaler scope,StandardScaler on all predictor columns,StandardScaler on 11 continuous columns only; dummies and interactions unscaled,StandardScaler on all predictor columns,declared
+C grid,"0.01, 0.1, 1.0, 10.0","0.01, 0.1, 1.0, 10.0","0.01, 0.1, 1.0, 10.0",declared
+Outer CV,"GroupKFold(5), grouped by match_id, no shuffle","GroupKFold(5), grouped by match_id, no shuffle","GroupKFold(5), grouped by match_id, no shuffle",declared
+Inner CV,GroupKFold(3) within each outer training fold,GroupKFold(3) within each outer training fold,GroupKFold(3) within each outer training fold,declared
+Tuning metric and tie rule,Pooled inner-validation Brier; smaller C wins within 1e-12,Pooled inner-validation Brier; exact smaller C wins,Pooled inner-validation Brier; exact smaller C wins,declared
+M0 / M1 predictors,57 / 58,57 / 58,57 / 58,computed
+Primary metric,"Pooled point-level Brier over 7,129 OOF points","Pooled point-level Brier over 7,129 OOF points","Pooled point-level Brier over 7,129 OOF points",declared+computed
+Delta definition,B_M1 - B_M0,B_M1 - B_M0,B_M1 - B_M0,declared+computed
+Bootstrap replicates / seed,"5,000 / 20261206","5,000 / 20261206","5,000 / 20261206",declared+computed
+Bootstrap sampling call,"rng.integers(0, n_matches, size=n_matches); counts via bincount","rng.choice(match_ids, size=n_matches, replace=True); rows expanded","rng.integers(0, n_matches, size=n_matches); weighted sums",declared+computed
+Bootstrap multiplicity,Preserved (match drawn k times enters k times),Preserved (match drawn k times enters k times),Preserved (match drawn k times enters k times),declared+computed
+Bootstrap interval,2.5th and 97.5th percentiles of Delta,2.5th and 97.5th percentiles of Delta,2.5th and 97.5th percentiles of Delta,declared+computed
+Sensitivity exclusion,Whole match_18,Whole match_18,Whole match_18,declared+computed
+Randomness in fitting,None; deterministic folds and lbfgs,None; deterministic folds and lbfgs,None; deterministic folds and lbfgs,declared

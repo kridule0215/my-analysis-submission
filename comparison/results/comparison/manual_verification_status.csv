@@ -1,0 +1,12 @@
+run,check,status,performer_recorded,evidence,note
+guided,Excel Brier recomputation,Completed in workbook,"Yes, Kristal",/Users/krikriminaj/my-analysis/results/execution/verification/Brier_Excel.xlsx,Cached values reproduce the Python Brier scores to about 1e-16; the workbook includes an explicit comparison block against main_brier.csv.
+guided,Manual game scoring check (Check1_Game),Completed in workbook,"Yes, Kristal",/Users/krikriminaj/my-analysis/results/execution/verification/raw_manual_checks.xlsx,"Conclusion text present: first game scores consistent before each point, including deuce/advantage and the game transition."
+guided,Manual set reconstruction (Check2_Set),Completed in workbook,"Yes, Kristal",/Users/krikriminaj/my-analysis/results/execution/verification/raw_manual_checks.xlsx,Conclusion text present: reconstructed 6-3 winner matches recorded set_victor for match_01 set 1.
+guided,Manual tie-break set reconstruction (Check3_Tiebreak),Completed in workbook,"Yes, Kristal",executions/guided/results/execution/verification/raw_manual_checks.xlsx,"Tie-break of match_01 set 2 reconstructed (6-8, set 6-7, Player 2); matches the single nonzero set_victor at point 155."
+guided,Manual point after a set boundary (Check3_Tiebreak),Completed in workbook,"Yes, Kristal",executions/guided/results/execution/verification/raw_manual_checks.xlsx,"Point 156 opens set 3 at sets 1-1, games 0-0, score 0-0."
+guided,Manual random eligible point (Check4_Random),Completed in workbook,"Yes, Kristal",executions/guided/results/execution/verification/raw_manual_checks.xlsx,"match_25 point 12 (seed 20261206): prior_share 6/11, roll5_share 3/5 and y_set_p1 = 1 match the model table."
+guided,Manual prior_share / roll5_share check,Completed; documented as manually performed,"Yes, in manual_checks.md",/Users/krikriminaj/my-analysis/results/execution/verification/manual_checks.md,Manually checked 3/5 = 0.6 for the row with point_no = 6.
+autonomous,Excel Brier recomputation,Not performed (optional),No,results/execution/verification/brier_excel_instructions.md,Input CSV and instructions prepared; workbook not present.
+autonomous,Manual point/set checks,Not performed (optional),No,results/execution/verification/manual_checks.md,Candidates and evidence prepared only.
+fresh,Excel Brier recomputation,Not performed (optional),No,results/execution/fresh_session/report.md,Not performed.
+fresh,Manual point/set checks,Not performed (optional),No,results/execution/fresh_session/report.md,Not performed.

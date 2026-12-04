@@ -1,0 +1,6 @@
+candidate_type,source_row,match_id,set_no,game_no,point_no,y_set_p1,set_winner,p1_games,p2_games,p1_sets,p2_sets,is_tiebreak,is_deciding_set,tb_target_T,tb_p1_points,tb_p2_points,prior_share,roll5_share,p_M0,p_M1
+first_eligible_start_of_point,5,match_01,1,1,6,1,1,0,0,0,0,0,0,7,0,0,0.6,0.6,0.6822776552563414,0.6836983841226206
+deuce_or_advantage,6,match_01,1,1,7,1,1,0,0,0,0,0,0,7,0,0,0.5,0.6,0.5498363477637176,0.5733076048460168
+tiebreak_point,141,match_01,2,13,142,0,2,6,6,1,0,1,0,7,0,0,0.5106382978723404,0.8,0.36812099809202103,0.3997825549041143
+after_set_boundary,63,match_01,2,1,64,0,2,0,0,1,0,0,0,7,0,0,0.5396825396825397,0.6,0.5593762118653759,0.5637651285285076
+random_eligible_point,5718,match_25,1,2,12,1,1,1,0,0,0,0,0,7,0,0,0.5454545454545454,0.6,0.7097765558039855,0.710887383327807

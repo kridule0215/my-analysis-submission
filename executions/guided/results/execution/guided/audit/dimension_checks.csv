@@ -1,0 +1,7 @@
+check,expected,observed,pass
+rows,7284,7284,True
+columns,46,46,True
+matches,31,31,True
+sets,117,117,True
+games,1188,1188,True
+players,32,32,True

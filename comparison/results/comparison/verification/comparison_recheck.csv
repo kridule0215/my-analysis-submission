@@ -1,0 +1,11 @@
+check,pass,detail
+source_files_unchanged_before_reruns,True,"before=265 current=265 missing=0 added=0 changed=0; per project: {'autonomous': 64, 'fresh': 57, 'guided': 144}"
+independent_headline_recompute,True,max_abs_diff=0
+all_pass_columns_explicitly_true,True,127 pass values checked; 0 not true; 0 missing/unrecognised; 0 failing file-column pairs
+archive_not_used_as_analysis_input,True,"in_artifact_registry=False; references: ['01_inputs_eligibility.py', '07_choices_errors.py', '09_report.py', '99_verify_comparison.py']"
+archive_exclusion_record_marks_unused,True,1 exclusion row(s); used_in_comparison all False
+archive_values_only_in_exclusion_records,True,4 occurrences; outside exclusion/gate: 0
+scripts_01_to_09_reproduce_outputs,True,"33 outputs compared, 0 changed"
+source_files_unchanged_after_reruns,True,"before=265 current=265 missing=0 added=0 changed=0; per project: {'autonomous': 64, 'fresh': 57, 'guided': 144}"
+after_manifest_regenerated_after_reruns_and_equals_before,True,"before=(265, 5) after=(265, 5); before-manifest unchanged=True"
+all_expected_outputs_present,True,35/35 present; missing=[]

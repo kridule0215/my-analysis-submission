@@ -1,0 +1,2 @@
+stage,rows_before,rows_after,expected_rows_after,reason
+feature_construction,7284,7129,7129,First five points of each match excluded from both M0 and M1.

@@ -1,0 +1,6 @@
+item,detail
+Tournament/year,"The manifest source_file_name is documented, but tournament/year are not verified by pseudonymized identifiers."
+Categorical shot-placement codes,"Meanings of serve_width, serve_depth, return_depth and winner_shot_type codes are not verified."
+Distance units,Units for p1_distance_run and p2_distance_run are not verified.
+Elapsed time meaning,elapsed_time format is observed; exact semantic definition is not verified.
+Cumulative-count discrepancies,Audit reports affected rows; source-side cause is not inferred.

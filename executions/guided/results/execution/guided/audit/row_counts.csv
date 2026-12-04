@@ -1,0 +1,2 @@
+stage,rows_before,rows_after,reason
+audit,7284,7284,"No filters, merges or drops applied; read-only audit."

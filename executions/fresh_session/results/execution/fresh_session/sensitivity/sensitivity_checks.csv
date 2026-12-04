@@ -1,0 +1,5 @@
+check,pass,detail
+saved_outer_folds_reused,True,no GroupKFold regeneration
+saved_inner_folds_reused,True,no inner GroupKFold regeneration
+only_anomaly_match_excluded,True,match_18
+all_fold_matches_present_after_exclusion,True,

@@ -1,0 +1,113 @@
+{
+  "script": "src/04_bootstrap_uncertainty.py",
+  "run_id": "guided",
+  "generated_at_utc": "2026-11-26T14:48:04.699516+00:00",
+  "stage": "Paired match-level bootstrap of saved OOF losses only; no model refit.",
+  "rows_before": 7129,
+  "rows_after": 7129,
+  "filter_reason": "No filters, merges or drops; the current corrected OOF table is used unchanged.",
+  "seed": 20261206,
+  "rng": "numpy.random.default_rng(20261206)",
+  "n_replicates": 5000,
+  "n_matches": 31,
+  "n_points": 7129,
+  "inputs": [
+    {
+      "role": "current_corrected_oof_predictions",
+      "path": "results/execution/guided/predictions/oof_predictions.csv",
+      "sha256": "ace5371adac25ec4eb5b7033b9282fc6d9d8337b152204fe2e6ba355346d4f05"
+    },
+    {
+      "role": "current_primary_metric_table",
+      "path": "results/execution/guided/metrics/main_brier.csv",
+      "sha256": "054463ea91b150e021ac59aea7f60b75a300ea3dd768ca3baf4ee5f962c715b5"
+    }
+  ],
+  "preflight": {
+    "n_points": 7129,
+    "n_matches": 31,
+    "n_unique_point_keys": 7129,
+    "target_binary": true,
+    "probabilities_finite_in_0_1": true,
+    "saved_row_losses_match": true,
+    "tolerance": 1e-12,
+    "computed": {
+      "Brier_M0": 0.2143599471364103,
+      "Brier_M1": 0.21438970588173684,
+      "Delta": 2.9758745326541325e-05
+    },
+    "reported": {
+      "Brier_M0": 0.2143599471364103,
+      "Brier_M1": 0.21438970588173684,
+      "Delta": 2.9758745326541325e-05
+    },
+    "abs_differences": {
+      "Brier_M0": 0.0,
+      "Brier_M1": 0.0,
+      "Delta": 0.0
+    }
+  },
+  "point_estimates": {
+    "Brier_M0": 0.2143599471364103,
+    "Brier_M1": 0.21438970588173684,
+    "Delta": 2.9758745326541325e-05
+  },
+  "bootstrap_results": {
+    "mean_brier_M0_across_replicates": 0.21398385421279353,
+    "mean_brier_M1_across_replicates": 0.21401338740083767,
+    "mean_delta_across_replicates": 2.9533188044123977e-05,
+    "delta_median": 2.8711462695188428e-05,
+    "delta_min": -0.000498911603178942,
+    "delta_max": 0.0006132409900762581,
+    "delta_percentile_2_5": -0.00024583984314474616,
+    "delta_percentile_97_5": 0.0003091390301432473,
+    "fraction_negative_delta": 0.4164,
+    "fraction_negative_delta_label": "Descriptive exploratory fraction only; not a p-value and not a posterior probability."
+  },
+  "interpretation": "The 95% percentile interval describes variation in the saved out-of-fold losses when whole matches are resampled with replacement. It does not capture uncertainty from refitting the models, re-tuning C or regenerating folds. The fraction of negative Deltas is descriptive and is not a p-value or posterior probability. A zero-spanning interval remains inconclusive; no causal claim is made.",
+  "analysis_choices": [
+    "Read only the current corrected guided OOF predictions; archived outputs were excluded.",
+    "Hard preflight gate: stop without writing outputs if recomputed Brier scores disagree with main_brier.csv beyond 1e-12.",
+    "Seed 20261206 with numpy.random.default_rng; 5,000 replicates; N=31 match IDs drawn with replacement in each replicate.",
+    "Preserve multiplicity: a match drawn k times contributes all of its point rows k times.",
+    "Use one identical multiset of matches for M0 and M1 in every replicate.",
+    "Compute pooled point-level Brier from duplicated point losses, not an unweighted average of match-level Brier values.",
+    "Empirical 2.5th and 97.5th percentiles of Delta; no bias correction or analytic interval.",
+    "No refitting, no C retuning, no fold regeneration and no sensitivity analysis."
+  ],
+  "warnings": [],
+  "package_versions": {
+    "python": "3.14.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  },
+  "provenance": {
+    "model_name_and_version": "No model calls in this stage; saved out-of-fold probabilities from sklearn.linear_model.LogisticRegression (scikit-learn 1.9.1, recorded in results/execution/guided/cv/environment.json) are read only.",
+    "relevant_prompt": "User approved Task 2 only from the proposed plan: run the guided paired match bootstrap with seed 20261206 and 5,000 replicates, preserve multiplicity, use identical draws for M0 and M1, calculate pooled point-level Brier, perform the Brier preflight, save replicate results plus summary/checks/interpretation under results/execution/guided/uncertainty/, and perform no other stage.",
+    "model_output": "No generated model output; bootstrap tables and this summary are the outputs.",
+    "stage_limits": {
+      "models_refit": false,
+      "C_retuned": false,
+      "folds_regenerated": false,
+      "sensitivity_run": false,
+      "autonomous_run": false,
+      "fresh_session_run": false,
+      "plan_modified": false,
+      "AGENTS_modified": false,
+      "raw_data_modified": false,
+      "existing_successful_outputs_modified": false,
+      "mistakes_md_modified": false
+    }
+  },
+  "check_count": 24,
+  "all_checks_pass": true,
+  "failed_checks": [],
+  "output_paths": [
+    "results/execution/guided/uncertainty/match_bootstrap.csv",
+    "results/execution/guided/uncertainty/bootstrap_draws.csv",
+    "results/execution/guided/uncertainty/bootstrap_summary.json",
+    "results/execution/guided/uncertainty/bootstrap_checks.csv",
+    "results/execution/guided/uncertainty/README.md"
+  ]
+}

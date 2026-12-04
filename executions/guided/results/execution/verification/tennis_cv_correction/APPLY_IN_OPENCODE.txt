@@ -1,0 +1,16 @@
+Read AGENTS.md, the approved plan.md, and:
+results/execution/verification/tennis_cv_correction/README.md
+
+Apply only the documented inner-CV correction to the guided fitting stage.
+
+Before changing or rerunning anything, create a uniquely timestamped archive under results/execution/guided/archive/. Preserve complete copies of the existing src/03_fit_models.py and the guided cv/, predictions/ and metrics/ folders. Do not overwrite a previous archive. Record that these pre-correction model outputs are superseded.
+
+Copy results/execution/verification/tennis_cv_correction/03_fit_models.py to src/03_fit_models.py, verifying that the two files have identical SHA-256 hashes. Keep raw data, the model table, predictor lists, audit/feature outputs, plan.md, AGENTS.md and manual checks unchanged.
+
+Run: uv run python src/03_fit_models.py --run-id guided --force
+
+Verify the new outer_folds.csv and inner_folds.csv match the archived assignments. Confirm every row of inner_prediction_coverage.csv has min_predictions_per_point = max_predictions_per_point = 1 and no nonfinite inner predictions. Report all validation checks, selected C values, Brier scores, Delta and any warnings. Recompute Brier scores from saved probabilities as a separate arithmetic check.
+
+Append the actual implementation error to mistakes.md, attributing detection to independent AI-assisted review by ChatGPT. Preserve all existing entries. Describe archival and rerunning as completed only after they happen.
+
+Do not run bootstrap, sensitivity, autonomous or fresh-session analysis. Do not access Desktop, Downloads or Music to find inputs; all required files are inside the project. Stop after reporting this corrected stage.

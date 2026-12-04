@@ -1,0 +1,19 @@
+{
+  "test_run_id": "verification_corrected",
+  "not_the_student_mac_guided_run": true,
+  "fold_assignments_identical_to_original_script": {
+    "outer_folds.csv": true,
+    "inner_folds.csv": true
+  },
+  "inner_coverage_configurations": 40,
+  "every_inner_prediction_count_is_one": true,
+  "warning_count": 0,
+  "metrics_recomputed_from_corrected_probabilities": {
+    "Brier_M0": 0.21435994713641032,
+    "Brier_M1": 0.214389705881736,
+    "Delta": 2.9758745325680902e-05
+  },
+  "repeat_run_preserves_existing_outputs": true,
+  "original_uploaded_script_sha256": "ace936383cb18a46b03852ab3432494b22f95e2b8184b4baea32755c07fd5947",
+  "corrected_script_sha256": "e3a3b798a1657d63b5f1830e9b984a796ace908f505d8804fc5a6e22dd894045"
+}

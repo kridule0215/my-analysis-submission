@@ -1,0 +1,2 @@
+rows_checked,p1_mismatch_cells,p2_mismatch_cells,total_mismatch_cells,distinct_affected_rows,affected_match_codes,affected_point_numbers,external_check_expected_rows,external_check_matches_local_count
+7284,18,21,21,21,['match_18'],"[21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]",21,True

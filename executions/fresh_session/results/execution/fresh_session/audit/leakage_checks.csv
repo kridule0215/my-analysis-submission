@@ -1,0 +1,8 @@
+check,pass,n_failures,detail
+prior_counts_strictly_earlier,True,0,
+roll5_previous_five_only,True,0,
+no_forbidden_predictors,True,0,
+tiebreak_and_regular_state_families_separated,True,0,
+no_missing_features_in_eligible_rows,True,0,
+target_constant_within_set,True,0,
+set_point_owner_matches_set_ending,True,0,

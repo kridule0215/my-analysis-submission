@@ -1,0 +1,22 @@
+{
+  "tag": "before",
+  "generated_at_utc": "2026-11-30T20:50:44.435580+00:00",
+  "projects": [
+    "guided",
+    "autonomous",
+    "fresh"
+  ],
+  "files": 265,
+  "files_by_project": {
+    "autonomous": 64,
+    "fresh": 57,
+    "guided": 144
+  },
+  "excluded": [
+    ".DS_Store",
+    ".git",
+    ".venv",
+    "__pycache__"
+  ],
+  "manifest_path": "results/comparison/manifests/before_manifest.csv"
+}

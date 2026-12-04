@@ -1,0 +1,146 @@
+{
+  "Brier_M0": 0.21539736414755212,
+  "Brier_M1": 0.21541132190406148,
+  "Delta": 1.3957756509364039e-05,
+  "n_points": 7129,
+  "metric_matches_within_1e_12": true,
+  "oof_integrity_failures": {},
+  "outer_fold_mismatches": 0,
+  "inner_design": [
+    {
+      "outer_fold": 1,
+      "outer_training_points": 5722,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "correct_train_points": 3843,
+          "correct_valid_points": 1879,
+          "actual_train_points_from_code": 1879,
+          "actual_valid_points_from_code": 3843
+        },
+        {
+          "inner_fold": 2,
+          "correct_train_points": 3843,
+          "correct_valid_points": 1879,
+          "actual_train_points_from_code": 1879,
+          "actual_valid_points_from_code": 3843
+        },
+        {
+          "inner_fold": 3,
+          "correct_train_points": 3758,
+          "correct_valid_points": 1964,
+          "actual_train_points_from_code": 1964,
+          "actual_valid_points_from_code": 3758
+        }
+      ]
+    },
+    {
+      "outer_fold": 2,
+      "outer_training_points": 5630,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "correct_train_points": 3751,
+          "correct_valid_points": 1879,
+          "actual_train_points_from_code": 1879,
+          "actual_valid_points_from_code": 3751
+        },
+        {
+          "inner_fold": 2,
+          "correct_train_points": 3757,
+          "correct_valid_points": 1873,
+          "actual_train_points_from_code": 1873,
+          "actual_valid_points_from_code": 3757
+        },
+        {
+          "inner_fold": 3,
+          "correct_train_points": 3752,
+          "correct_valid_points": 1878,
+          "actual_train_points_from_code": 1878,
+          "actual_valid_points_from_code": 3752
+        }
+      ]
+    },
+    {
+      "outer_fold": 3,
+      "outer_training_points": 5722,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "correct_train_points": 3842,
+          "correct_valid_points": 1880,
+          "actual_train_points_from_code": 1880,
+          "actual_valid_points_from_code": 3842
+        },
+        {
+          "inner_fold": 2,
+          "correct_train_points": 3749,
+          "correct_valid_points": 1973,
+          "actual_train_points_from_code": 1973,
+          "actual_valid_points_from_code": 3749
+        },
+        {
+          "inner_fold": 3,
+          "correct_train_points": 3853,
+          "correct_valid_points": 1869,
+          "actual_train_points_from_code": 1869,
+          "actual_valid_points_from_code": 3853
+        }
+      ]
+    },
+    {
+      "outer_fold": 4,
+      "outer_training_points": 5728,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "correct_train_points": 3852,
+          "correct_valid_points": 1876,
+          "actual_train_points_from_code": 1876,
+          "actual_valid_points_from_code": 3852
+        },
+        {
+          "inner_fold": 2,
+          "correct_train_points": 3846,
+          "correct_valid_points": 1882,
+          "actual_train_points_from_code": 1882,
+          "actual_valid_points_from_code": 3846
+        },
+        {
+          "inner_fold": 3,
+          "correct_train_points": 3758,
+          "correct_valid_points": 1970,
+          "actual_train_points_from_code": 1970,
+          "actual_valid_points_from_code": 3758
+        }
+      ]
+    },
+    {
+      "outer_fold": 5,
+      "outer_training_points": 5714,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "correct_train_points": 3744,
+          "correct_valid_points": 1970,
+          "actual_train_points_from_code": 1970,
+          "actual_valid_points_from_code": 3744
+        },
+        {
+          "inner_fold": 2,
+          "correct_train_points": 3847,
+          "correct_valid_points": 1867,
+          "actual_train_points_from_code": 1867,
+          "actual_valid_points_from_code": 3847
+        },
+        {
+          "inner_fold": 3,
+          "correct_train_points": 3837,
+          "correct_valid_points": 1877,
+          "actual_train_points_from_code": 1877,
+          "actual_valid_points_from_code": 3837
+        }
+      ]
+    }
+  ]
+}

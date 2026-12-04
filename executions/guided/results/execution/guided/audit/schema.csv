@@ -1,0 +1,47 @@
+column,dtype,non_null,missing,n_unique,example_values
+match_id,str,7284,0,31,match_01; match_02; match_03; match_04
+player1,str,7284,0,19,player_05; player_03; player_12; player_01
+player2,str,7284,0,22,player_26; player_23; player_13; player_15
+elapsed_time,str,7284,0,5639,0:00:00; 0:00:38; 0:01:01; 0:01:31
+set_no,int64,7284,0,5,1; 2; 3; 4
+game_no,int64,7284,0,13,1; 2; 3; 4
+point_no,int64,7284,0,337,1; 2; 3; 4
+p1_sets,int64,7284,0,3,0; 1; 2
+p2_sets,int64,7284,0,3,0; 1; 2
+p1_games,int64,7284,0,7,0; 1; 2; 3
+p2_games,int64,7284,0,7,0; 1; 2; 3
+p1_score,str,7284,0,14,0; 15; 30; 40
+p2_score,str,7284,0,15,0; 15; 30; 40
+server,int64,7284,0,2,1; 2
+serve_no,int64,7284,0,2,2; 1
+point_victor,int64,7284,0,2,2; 1
+p1_points_won,int64,7284,0,177,0; 1; 2; 3
+p2_points_won,int64,7284,0,169,1; 2; 3; 4
+game_victor,int64,7284,0,3,0; 1; 2
+set_victor,int64,7284,0,3,0; 1; 2
+p1_ace,int64,7284,0,2,0; 1
+p2_ace,int64,7284,0,2,0; 1
+p1_winner,int64,7284,0,2,0; 1
+p2_winner,int64,7284,0,2,0; 1
+winner_shot_type,str,7284,0,3,0; F; B
+p1_double_fault,int64,7284,0,2,0; 1
+p2_double_fault,int64,7284,0,2,0; 1
+p1_unf_err,int64,7284,0,2,1; 0
+p2_unf_err,int64,7284,0,2,0; 1
+p1_net_pt,int64,7284,0,2,0; 1
+p2_net_pt,int64,7284,0,2,0; 1
+p1_net_pt_won,int64,7284,0,2,0; 1
+p2_net_pt_won,int64,7284,0,2,0; 1
+p1_break_pt,int64,7284,0,2,0; 1
+p2_break_pt,int64,7284,0,2,0; 1
+p1_break_pt_won,int64,7284,0,2,0; 1
+p2_break_pt_won,int64,7284,0,2,0; 1
+p1_break_pt_missed,int64,7284,0,2,0; 1
+p2_break_pt_missed,int64,7284,0,2,0; 1
+p1_distance_run,float64,7284,0,6349,6.0; 5.253; 13.8; 51.108
+p2_distance_run,float64,7284,0,6291,7.84; 7.094; 19.808; 75.631
+rally_count,int64,7284,0,31,2; 1; 4; 13
+speed_mph,float64,6532,752,66,95.0; 118.0; 120.0; 130.0
+serve_width,str,7230,54,5,BC; B; BW; W
+serve_depth,str,7230,54,2,NCTL; CTL
+return_depth,str,5975,1309,2,ND; D

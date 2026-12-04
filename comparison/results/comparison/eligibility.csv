@@ -1,0 +1,4 @@
+run,raw_rows,eligible_rows,rows_removed,removal_reason,matches,sets,duplicate_point_keys,unique_point_keys,sensitivity_rows,sensitivity_rows_removed,sensitivity_matches,sensitivity_excluded_match
+guided,7284,7129,155,First five points of each match excluded from both models,31,117,0,7129,6860,269,30,match_18
+autonomous,7284,7129,155,First five points of each match excluded from both models,31,117,0,7129,6860,269,30,match_18
+fresh,7284,7129,155,First five points of each match excluded from both models,31,117,0,7129,6860,269,30,match_18

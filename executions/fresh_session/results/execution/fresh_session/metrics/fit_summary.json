@@ -1,0 +1,32 @@
+{
+  "n_points": 7129,
+  "n_matches": 31,
+  "B_M0": 0.21435994713641032,
+  "B_M1": 0.21438970588173575,
+  "Delta": 2.9758745325431102e-05,
+  "C_selected_by_fold": {
+    "1": {
+      "M0": 0.1,
+      "M1": 0.1
+    },
+    "2": {
+      "M0": 0.01,
+      "M1": 0.01
+    },
+    "3": {
+      "M0": 0.01,
+      "M1": 0.01
+    },
+    "4": {
+      "M0": 0.01,
+      "M1": 0.01
+    },
+    "5": {
+      "M0": 0.01,
+      "M1": 0.01
+    }
+  },
+  "n_fit_warnings": 0,
+  "max_n_iter": 25,
+  "seed_note": "No randomness in fitting; GroupKFold has no shuffle; lbfgs is deterministic."
+}

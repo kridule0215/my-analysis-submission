@@ -1,0 +1,59 @@
+column,type,definition,models,reference
+p1_games,numeric,Absolute games won by player1 in the current set at the start of the point.,"M0,M1",
+p2_games,numeric,Absolute games won by player2 in the current set at the start of the point.,"M0,M1",
+p1_sets,numeric,Completed sets won by player1 before the point.,"M0,M1",
+p2_sets,numeric,Completed sets won by player2 before the point.,"M0,M1",
+set_no,numeric,Set index.,"M0,M1",
+server_p1,binary,1 if player1 serves at the start of the point.,"M0,M1",
+is_tiebreak,binary,1 if games are 6-6 (tie-break game).,"M0,M1",
+is_deciding_set,binary,1 if set_no == 5.,"M0,M1",
+tb_target_T,numeric,"7 for sets 1-4, 10 for set 5; preserved for all rows.","M0,M1",
+tb_p1_points,numeric,Numeric tie-break points for player1; 0 outside tie-breaks.,"M0,M1",
+tb_p2_points,numeric,Numeric tie-break points for player2; 0 outside tie-breaks.,"M0,M1",
+tb_point_diff,numeric,tb_p1_points - tb_p2_points.,"M0,M1",
+prior_share,numeric,Strictly earlier player1 point wins / strictly earlier completed points in the match.,"M0,M1",
+roll5_share,numeric,"Mean of the previous five completed point outcomes (1=player1, 0=player2).",M1,
+psr_0_15,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_0_30,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_0_40,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_15_0,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_15_15,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_15_30,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_15_40,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_30_0,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_30_15,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_30_30,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_30_40,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_40_0,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_40_15,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_40_30,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_40_40,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_AD_40,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+psr_40_AD,one-hot,Regular-game point-state dummy.,"M0,M1",0-0
+rsg_thirty,one-hot,Collapsed regular-game state group dummy.,"M0,M1",early
+rsg_forty,one-hot,Collapsed regular-game state group dummy.,"M0,M1",early
+rsg_deuce,one-hot,Collapsed regular-game state group dummy.,"M0,M1",early
+rsg_advantage,one-hot,Collapsed regular-game state group dummy.,"M0,M1",early
+spo_p1,one-hot,Regular-game set-point owner dummy.,"M0,M1",none
+spo_p2,one-hot,Regular-game set-point owner dummy.,"M0,M1",none
+tbsg_one_at_target,one-hot,Tie-break state group dummy.,"M0,M1",tb_early
+tbsg_both_at_target,one-hot,Tie-break state group dummy.,"M0,M1",tb_early
+tbspo_p1,one-hot,Tie-break set-point owner dummy.,"M0,M1",none
+tbspo_p2,one-hot,Tie-break set-point owner dummy.,"M0,M1",none
+rsg_thirty_x_server,interaction,reg_state_group dummy x server_p1.,"M0,M1",
+rsg_forty_x_server,interaction,reg_state_group dummy x server_p1.,"M0,M1",
+rsg_deuce_x_server,interaction,reg_state_group dummy x server_p1.,"M0,M1",
+rsg_advantage_x_server,interaction,reg_state_group dummy x server_p1.,"M0,M1",
+rsg_thirty_x_spo_p1,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+rsg_thirty_x_spo_p2,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+rsg_forty_x_spo_p1,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+rsg_forty_x_spo_p2,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+rsg_deuce_x_spo_p1,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+rsg_deuce_x_spo_p2,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+rsg_advantage_x_spo_p1,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+rsg_advantage_x_spo_p2,interaction,reg_state_group dummy x set_point_owner dummy.,"M0,M1",
+tb_point_diff_x_server,interaction,tb_point_diff x server_p1.,"M0,M1",
+tbsg_one_at_target_x_tbspo_p1,interaction,tb_state_group dummy x tb_set_point_owner dummy.,"M0,M1",
+tbsg_one_at_target_x_tbspo_p2,interaction,tb_state_group dummy x tb_set_point_owner dummy.,"M0,M1",
+tbsg_both_at_target_x_tbspo_p1,interaction,tb_state_group dummy x tb_set_point_owner dummy.,"M0,M1",
+tbsg_both_at_target_x_tbspo_p2,interaction,tb_state_group dummy x tb_set_point_owner dummy.,"M0,M1",

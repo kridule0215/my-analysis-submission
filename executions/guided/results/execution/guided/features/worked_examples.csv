@@ -1,0 +1,9 @@
+example,note,source_line,match_id,set_no,game_no,point_no,p1_score,p2_score,server,point_victor_context_only,stored_p1_cum_context_only,stored_p2_cum_context_only,prior_p1_wins,prior_p2_wins,prior_points,prior_share,prev1_is_p1,prev2_is_p1,prev3_is_p1,prev4_is_p1,prev5_is_p1,roll5_share,is_tiebreak,tb_target_T,tb_p1_points,tb_p2_points,setpt_p1,setpt_p2,tbsetpt_p1,tbsetpt_p2,y_set_p1
+first_eligible_point,First START-of-point row with point_no >= 6.,7,match_01,1,1,6,40,30,1,2,3,3,3,2,5,0.6,1.0,1.0,0.0,1.0,0.0,0.6,0,7,0.0,0.0,0,0,0,0,1
+deuce,Regular-game deuce state (40-40).,8,match_01,1,1,7,40,40,1,1,4,3,3,3,6,0.5,0.0,1.0,1.0,0.0,1.0,0.6,0,7,0.0,0.0,0,0,0,0,1
+advantage,Regular-game advantage state.,9,match_01,1,1,8,AD,40,1,2,4,4,4,3,7,0.5714285714285714,1.0,0.0,1.0,1.0,0.0,0.6,0,7,0.0,0.0,0,0,0,0,1
+ordinary_tiebreak,Tie-break in set 1-4 uses T=7.,143,match_01,2,13,142,0,0,2,2,72,70,72,69,141,0.5106382978723404,1.0,1.0,1.0,1.0,0.0,0.8,1,7,0.0,0.0,0,0,0,0,0
+fifth_set_tiebreak,Fifth-set tie-break uses T=10.,956,match_04,5,13,320,0,0,1,1,162,158,161,158,319,0.5047021943573667,0.0,1.0,0.0,0.0,0.0,0.2,1,10,0.0,0.0,0,0,0,0,0
+set_boundary,First eligible point after a set boundary; history remains within match.,65,match_01,2,1,64,0,0,2,2,34,30,34,29,63,0.5396825396825397,1.0,1.0,1.0,0.0,0.0,0.6,0,7,0.0,0.0,0,0,0,0,0
+cumulative_anomaly_block,Stored cumulatives are anomalous; features use reconstructed prior counts only.,4035,match_18,1,4,21,0,0,2,2,12,8,12,8,20,0.6,1.0,1.0,1.0,1.0,0.0,0.8,0,7,0.0,0.0,0,0,0,0,1
+cumulative_anomaly_block,Stored cumulatives are anomalous; features use reconstructed prior counts only.,4055,match_18,1,7,41,30,30,1,1,12,8,20,20,40,0.5,1.0,1.0,0.0,0.0,0.0,0.4,0,7,0.0,0.0,0,0,0,0,1

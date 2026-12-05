@@ -190,6 +190,7 @@ projects.
 | File | Nature |
 |---|---|
 | `README.md` | new |
+| `index.html` | new; project web page |
 | `requirements.txt` | new |
 | `config/paths.json` | new |
 | `environments/*.md` | new; quotes values from run-recorded environment files |

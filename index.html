@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does momentum predict who wins the set? · Kristal Dule</title>
+<meta name="description" content="Individual AI Project, 20595 Business Analytics: does recent momentum improve the prediction of tennis set winners?">
+<style>
+  :root {
+    --bg: #f5f4f0; --card: #ffffff; --ink: #1a1a1a; --ink-2: #5f5e5a; --ink-3: #888780;
+    --line: rgba(11,11,11,0.10); --line-2: rgba(11,11,11,0.22); --tile: #f1efe8;
+    --accent: #185FA5; --accent-soft: #85B7EB; --accent-bg: #e6f1fb; --accent-ink: #0c447c;
+    --danger: #a32d2d; --danger-bg: #fcebeb; --ok: #3b6d11; --ok-bg: #eaf3de;
+    --grid: #e7e7e7; --axis: #c2c2c2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141414; --card: #1f1f1f; --ink: #efefef; --ink-2: #a8a8a8; --ink-3: #878787;
+      --line: rgba(255,255,255,0.10); --line-2: rgba(255,255,255,0.24); --tile: #2a2a2a;
+      --accent: #85B7EB; --accent-soft: #378ADD; --accent-bg: #0c2a47; --accent-ink: #b5d4f4;
+      --danger: #f09595; --danger-bg: #3a1a1a; --ok: #97c459; --ok-bg: #1e2c12;
+      --grid: #303030; --axis: #474747;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px; line-height: 1.6; }
+  main { max-width: 820px; margin: 0 auto; padding: 40px 20px 56px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 40px 36px; }
+  .eyebrow { font-size: 13px; color: var(--ink-2); margin: 0 0 8px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 20px; font-weight: 500; margin: 0 0 6px; }
+  .lead { color: var(--ink-2); margin: 0 0 24px; font-size: 17px; }
+  .muted { color: var(--ink-2); font-size: 14px; margin: 0 0 12px; }
+  section { margin-top: 40px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+  .tile { background: var(--tile); border-radius: 10px; padding: 14px 16px; }
+  .tile .k { font-size: 13px; color: var(--ink-2); margin: 0 0 4px; }
+  .tile .v { font-size: 24px; font-weight: 500; margin: 0; font-variant-numeric: tabular-nums; }
+  .callout { border-left: 3px solid var(--line-2); padding: 10px 16px; margin: 16px 0 0; }
+  .legend { display: flex; gap: 18px; font-size: 13px; color: var(--ink-2); margin: 8px 0 4px; flex-wrap: wrap; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  svg text { font-family: inherit; }
+  .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .feat { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .feat b { display: block; font-weight: 500; font-size: 15px; }
+  .feat small { color: var(--ink-2); font-size: 14px; }
+  .feat.m1 { border: 2px solid var(--accent); }
+  .badge { background: var(--accent-bg); color: var(--accent-ink); font-size: 12px; padding: 2px 8px; border-radius: 6px; margin-right: 6px; font-weight: 400; }
+  .timeline { display: grid; grid-template-columns: 30px 1fr; column-gap: 14px; }
+  .dotcol { display: flex; flex-direction: column; align-items: center; }
+  .dot { width: 30px; height: 30px; border-radius: 50%; background: var(--tile); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500; color: var(--ink-2); }
+  .dot.err { background: var(--danger-bg); color: var(--danger); }
+  .dot.ok { background: var(--ok-bg); color: var(--ok); }
+  .stem { flex: 1; width: 1px; background: var(--line-2); min-height: 16px; }
+  .step { padding-bottom: 18px; }
+  .step b { font-weight: 500; display: block; }
+  .step.err b { color: var(--danger); }
+  .step small { color: var(--ink-2); font-size: 14px; }
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 10px; }
+  .links a { display: block; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--ink); text-decoration: none; font-size: 15px; }
+  .links a:hover { border-color: var(--line-2); background: var(--tile); }
+  .links a span { display: block; color: var(--ink-2); font-size: 13px; }
+  footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+  @media (max-width: 560px) { .card { padding: 28px 20px; } h1 { font-size: 27px; } }
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+
+  <p class="eyebrow">Individual AI Project · 20595 Business Analytics · Kristal Dule</p>
+  <h1>Does momentum predict who wins the set?</h1>
+  <p class="lead">A model using the score, the server and match performance (M0) is compared with the same model plus the share of the last five points won (M1).</p>
+
+  <div class="tiles">
+    <div class="tile"><p class="k">Points</p><p class="v">7,129</p></div>
+    <div class="tile"><p class="k">Matches</p><p class="v">31</p></div>
+    <div class="tile"><p class="k">Brier M0</p><p class="v">0.21436</p></div>
+    <div class="tile"><p class="k">Brier M1</p><p class="v">0.21439</p></div>
+  </div>
+
+  <section>
+    <h2>Result</h2>
+    <p class="muted">Delta = Brier(M1) − Brier(M0), in units of 10⁻⁴, with its 95% bootstrap interval. A lower Brier score is better, so a Delta below zero would favour M1.</p>
+    <div class="legend">
+      <span><i class="sw" style="background: var(--accent-soft);"></i>95% bootstrap interval</span>
+      <span><i class="sw" style="background: var(--accent); border-radius: 50%;"></i>Delta</span>
+    </div>
+    <svg viewBox="0 0 640 175" width="100%" role="img" aria-labelledby="ct cd">
+      <title id="ct">Delta by run with 95% bootstrap interval</title>
+      <desc id="cd">Guided +0.30 (−2.46 to +3.09); autonomous −1.07 (−7.20 to +5.16); fresh session +0.30 (−2.46 to +3.09), in units of 10⁻⁴. All intervals include zero.</desc>
+      <g stroke="var(--grid)" stroke-width="1">
+        <line x1="130" y1="12" x2="130" y2="140"/><line x1="200" y1="12" x2="200" y2="140"/>
+        <line x1="270" y1="12" x2="270" y2="140"/><line x1="340" y1="12" x2="340" y2="140"/>
+        <line x1="480" y1="12" x2="480" y2="140"/><line x1="550" y1="12" x2="550" y2="140"/>
+        <line x1="620" y1="12" x2="620" y2="140"/>
+      </g>
+      <line x1="410" y1="12" x2="410" y2="140" stroke="var(--axis)" stroke-width="1.5"/>
+      <g font-size="13" fill="var(--ink-2)" text-anchor="end">
+        <text x="118" y="35">Guided</text><text x="118" y="80">Autonomous</text><text x="118" y="125">Fresh session</text>
+      </g>
+      <g fill="var(--accent-soft)">
+        <rect x="324.0" y="23" width="194.2" height="14" rx="4"/>
+        <rect x="158.0" y="68" width="432.6" height="14" rx="4"/>
+        <rect x="324.0" y="113" width="194.2" height="14" rx="4"/>
+      </g>
+      <g fill="var(--accent)" stroke="var(--card)" stroke-width="2">
+        <circle cx="420.4" cy="30" r="6.5"/><circle cx="372.7" cy="75" r="6.5"/><circle cx="420.4" cy="120" r="6.5"/>
+      </g>
+      <g font-size="12" fill="var(--ink-2)" text-anchor="middle">
+        <text x="130" y="162">−8</text><text x="200" y="162">−6</text><text x="270" y="162">−4</text><text x="340" y="162">−2</text>
+        <text x="410" y="162">0</text><text x="480" y="162">+2</text><text x="550" y="162">+4</text><text x="620" y="162">+6</text>
+      </g>
+    </svg>
+    <p class="callout">Every interval crosses zero: in this dataset, recent momentum adds no reliable predictive value beyond the score, the server and overall match performance.</p>
+  </section>
+
+  <section>
+    <h2>What the models use</h2>
+    <p class="muted">Only information available before each point. Nothing about player identity, tournament or surface.</p>
+    <div class="grid-cards">
+      <div class="feat"><b>Point score</b><small>15-0 … 40-40, deuce, advantage</small></div>
+      <div class="feat"><b>Games and sets</b><small>Games, sets won, deciding set</small></div>
+      <div class="feat"><b>Server and set points</b><small>Who serves, who can close the set</small></div>
+      <div class="feat"><b>Tie-break</b><small>Tie-break points, target, lead</small></div>
+      <div class="feat"><b>Match performance</b><small>Share of all earlier points won</small></div>
+      <div class="feat m1"><b><span class="badge">M1 only</span>Momentum</b><small>Share of the last five points won</small></div>
+    </div>
+    <p class="muted" style="margin-top: 12px;">M0 uses 57 inputs; M1 uses the same 57 plus momentum. Every input exists in any tennis match, so the models can be applied to point-by-point data from other tournaments; their performance there has not been tested.</p>
+  </section>
+
+  <section>
+    <h2>How the project was built</h2>
+    <div class="timeline" style="margin-top: 14px;">
+      <div class="dotcol"><div class="dot">1</div><div class="stem"></div></div>
+      <div class="step"><b>Plan and hypothesis</b><small>Question, models and the result that would reject the hypothesis fixed before any result.</small></div>
+      <div class="dotcol"><div class="dot">2</div><div class="stem"></div></div>
+      <div class="step"><b>Guided run</b><small>The agent wrote and ran the code; all 46 of its automated checks passed.</small></div>
+      <div class="dotcol"><div class="dot err">!</div><div class="stem"></div></div>
+      <div class="step err"><b>Error found by reading the code</b><small>The inner cross-validation mask was inverted; the checks never counted predictions per point.</small></div>
+      <div class="dotcol"><div class="dot">3</div><div class="stem"></div></div>
+      <div class="step"><b>Correction and rerun</b><small>The numbers moved slightly; the conclusion did not.</small></div>
+      <div class="dotcol"><div class="dot">4</div><div class="stem"></div></div>
+      <div class="step"><b>Autonomous and fresh-session runs</b><small>Same plan, same conclusion.</small></div>
+      <div class="dotcol"><div class="dot ok">✓</div></div>
+      <div class="step"><b>Manual verification</b><small>Brier score recomputed in Excel; game, set, tie-break and random-point checks by hand.</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Documents</h2>
+    <div class="links" style="margin-top: 12px;">
+      <a href="https://github.com/kridule0215/my-analysis-submission/blob/main/docs/analysis_and_interpretation.md">Analysis<span>Design, results, limits</span></a>
+      <a href="https://github.com/kridule0215/my-analysis-submission/blob/main/docs/error_analysis.md">Error analysis<span>What went wrong</span></a>
+      <a href="https://github.com/kridule0215/my-analysis-submission/blob/main/docs/reflection.md">Reflection<span>What I learned</span></a>
+      <a href="https://github.com/kridule0215/my-analysis-submission/blob/main/executions/guided/results/execution/verification/manual_checks.md">Manual checks<span>Verification by hand</span></a>
+      <a href="https://github.com/kridule0215/my-analysis-submission">Repository<span>Code and README</span></a>
+    </div>
+  </section>
+
+  <footer>This page summarises the project documents in the repository and was prepared with the help of Claude (Anthropic). All numbers come from the saved results.</footer>
+
+</div>
+</main>
+</body>
+</html>

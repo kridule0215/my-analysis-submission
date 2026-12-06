@@ -13,12 +13,12 @@
 
 | Graded axis | Where to look | What it contains |
 |---|---|---|
-| **Analysis** (50%) | [`docs/analysis_and_interpretation.md`](docs/analysis_and_interpretation.md) | Question, design, results, interpretation and limitations |
+| **Analysis** | [`docs/analysis_and_interpretation.md`](docs/analysis_and_interpretation.md) | Question, design, results, interpretation and limitations |
 | | [`comparison/results/comparison/report.md`](comparison/results/comparison/report.md) | Comparison of the guided, autonomous and fresh-session runs |
-| **Reflection** (30%) | [`docs/reflection.md`](docs/reflection.md) | What was done, what went wrong and why, lessons for relying on the agent |
+| **Reflection** | [`docs/reflection.md`](docs/reflection.md) | What was done, what went wrong and why, lessons for relying on the agent |
 | | [`docs/error_analysis.md`](docs/error_analysis.md) | All recorded errors across the three runs, how they were found and corrected |
 | | [`executions/guided/mistakes.md`](executions/guided/mistakes.md) | Error log of the guided run, including the inner-CV correction (§8) |
-| **Verification** (20%) | [`Brier_Excel.xlsx`](executions/guided/results/execution/verification/Brier_Excel.xlsx) | Headline Brier scores recomputed by hand in Excel and compared with Python |
+| **Verification** | [`Brier_Excel.xlsx`](executions/guided/results/execution/verification/Brier_Excel.xlsx) | Headline Brier scores recomputed by hand in Excel and compared with Python |
 | | [`raw_manual_checks.xlsx`](executions/guided/results/execution/verification/raw_manual_checks.xlsx) | Manual checks: game scoring, set target, tie-break set, set boundary, random point |
 | | [`manual_checks.md`](executions/guided/results/execution/verification/manual_checks.md) | Written summary of every manual check |
 | | [`docs/manual_checks_inventory.md`](docs/manual_checks_inventory.md) | Every human check across the three runs: status and performer |

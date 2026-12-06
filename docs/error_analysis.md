@@ -147,15 +147,12 @@ Status is recorded in `docs/manual_checks_inventory.md` and, at run level, in
 | guided | Point after a set boundary (`Check3_Tiebreak`) | completed; point 156 opens set 3 at sets 1-1, games 0-0, score 0-0 |
 | guided | Random eligible point (`Check4_Random`) | completed; `match_25` point 12: `prior_share`, `roll5_share` and `y_set_p1` match the model table |
 | guided | `prior_share` / `roll5_share` check | completed; recorded as human-performed (3/5 = 0.6) |
-| autonomous | Brier recomputation | not performed; input and instructions prepared |
-| autonomous | Point/set checks (5 candidates) | not performed; candidates and evidence prepared |
-| fresh | Brier recomputation | not performed |
-| fresh | Point/set checks | not performed |
 
-All guided workbook checks are attributed (performed by Kristal). The four
-autonomous and fresh items are optional and are not required merely because
-their templates mark them pending. See `docs/manual_checks_inventory.md` §2 for
-the reasoning.
+
+All guided workbook checks are attributed (performed by Kristal). The autonomous
+and fresh-session runs also prepared templates for optional Brier and
+point/set checks; these were not performed, as they are not required (see
+`docs/manual_checks_inventory.md` §2).
 
 No item is described as completed unless its evidence file contains a recorded
 conclusion. The submission does not treat a template as evidence that a check
@@ -291,5 +288,6 @@ The pre-change scripts, report and verification outputs are preserved at
 - The guided model-selector observation is recorded as unverified. No claim is
   made about which model produced which message, and no claim is made that the
   statistical results were affected.
-- Manual checks are incomplete for two of the three runs. Their status is stated
-  as pending wherever it is reported.
+- Human checks were performed on the guided run only; the optional checks
+  prepared by the autonomous and fresh-session runs were not performed (see
+  `docs/manual_checks_inventory.md` §2).
